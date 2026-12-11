@@ -27,8 +27,8 @@ All seven root-level vocabulary files use the same bundle shape:
 - `vocabulary_matching_conflicts` exports the matching-conflict report.
 
 Use the complete corpus when you want collections spanning levels. To build a
-cumulative N4 pool, combine N5 and N4 study items by stable ID. These partitions
-have not yet been published to npm.
+cumulative N4 pool, combine N5 and N4 study items by stable ID. The partitions
+ship with versions of `japanese-json` that include the vocabulary exports.
 
 ## Schema and identity
 

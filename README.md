@@ -10,10 +10,9 @@ study tools and learning games.
 npm install japanese-json
 ```
 
-The published npm package provides the kana and kanji examples below. The
-vocabulary examples require a checkout that includes the vocabulary data until
-a new npm version is published. In that checkout, run them from the repository
-root and replace `require("japanese-json")` with `require(".")`.
+The vocabulary examples require a version that includes the vocabulary exports;
+npm version 2.2.1 does not include them. If you're working from a source checkout,
+run the examples from the repository root with `require(".")` instead.
 
 ## Kana and kanji
 
