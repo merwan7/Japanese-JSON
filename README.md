@@ -37,6 +37,8 @@ console.log(kanji_map_n5["水"]); // { On: ['sui'], Kun: ['mizu'] }
   [`kanji-english-n5.json`](kanji-english-n5.json) file maps characters to
   short English glosses and is not a named export from the package entry point.
 
+Broader coverage of modern kanji is still a goal for a future release.
+
 ## Vocabulary
 
 The draft corpus has **300 words in 30 themed collections**, with meaning
