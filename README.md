@@ -1,122 +1,89 @@
-# Japanese syllabary in JSON format
+# Japanese-JSON
 
-There are a few transformation functions that you can use in transform.js -- you can use them as an example on how to generate files that might be more useful to you.
+Japanese kana, kanji lists, and a draft vocabulary corpus in JSON. The
+vocabulary data includes kana readings, furigana, and short meaning labels for
+study tools and learning games.
 
-This is obviously a work in progress. In the future, I will be working on these aspects of the data set:
+## Install
 
-- Verifying Kunrei-shiki romanization (ISO 3602) for rōmaji interpretations of the characters.
-- Looking at possibly organizing things in different schemas for easier uses.
-- My goal is to add modern Kanji as well, although obviously this will take a longer time.
+```sh
+npm install japanese-json
+```
 
-Please contact me if you have suggestions, ideas or any questions.
+The published npm package provides the kana and kanji examples below. The
+vocabulary examples require a checkout that includes the vocabulary data until
+a new npm version is published. In that checkout, run them from the repository
+root and replace `require("japanese-json")` with `require(".")`.
 
-You can use this data by installing it from npm like this:
+## Kana and kanji
 
-`npm i japanese-json`
+```js
+const { kana, kanji_array_n5, kanji_map_n5 } = require("japanese-json");
 
-## Vocabulary for learning games
+console.log(kana.k.a.Seion);
+// { Katakana: 'カ', Hiragana: 'か', Romaji: 'ka' }
 
-The repository now includes a draft vocabulary dataset with 300 words, 30 themed
-collections, and English, Spanish, German, and Arabic meaning labels. Each word has
-an explicitly selected spelling, kana reading, furigana, and dictionary sense.
-Topics span daily life, shopping, health, work, society, reasoning, and negotiation.
+console.log(kanji_array_n5.includes("水")); // true
+console.log(kanji_map_n5["水"]); // { On: ['sui'], Kun: ['mizu'] }
+```
+
+- [`kana.json`](kana.json) groups kana by leading consonant, vowel or yōon
+  ending, and voicing (`Seion`, `Dakuon`, or `Handakuon`, where available).
+  Each entry has katakana, hiragana, and rōmaji. The leading key is `-` for
+  standalone vowels and `*` for standalone ん.
+- The `kanji_array_n5` through `kanji_array_n1` exports are tentative kanji
+  lists grouped by JLPT level, not an official or verified syllabus.
+- [`kanji-map-n5.json`](kanji-map-n5.json) maps N5 kanji to rōmaji on'yomi
+  (`On`) and kun'yomi (`Kun`) arrays. The separate
+  [`kanji-english-n5.json`](kanji-english-n5.json) file maps characters to
+  short English glosses and is not a named export from the package entry point.
+
+## Vocabulary
+
+The draft corpus has **300 words in 30 themed collections**, with meaning
+labels in English, Spanish, German, and Arabic. Each study item links a chosen
+written form and kana reading to a specific dictionary sense.
 
 ```js
 const { vocabulary, vocabulary_n5 } = require("japanese-json");
 
-console.log(vocabulary.vocabulary[0].variants[0]);
-// { id: 'written-mizu', written: '水', reading: 'みず', furigana: [...] }
+const water = vocabulary.vocabulary.find(({ id }) => id === "vocab.mizu");
+console.log(water.variants[0].written, water.variants[0].reading);
+// 水 みず
 
-console.log(vocabulary_n5.studyItems[0].jlpt);
-// { level: 'N5', basis: 'repository-kanji-lists', status: 'inferred', ... }
+const item = vocabulary_n5.studyItems.find(({ vocabularyId }) => vocabularyId === water.id);
+console.log(item.jlpt.level, item.jlpt.status);
+// N5 inferred
 ```
 
-These new exports are in this checkout; the existing published npm version will
-not include them until a release is published. No existing exports were removed.
+| Export | Contents |
+| --- | --- |
+| `vocabulary` | Full bundle: vocabulary entries, study items, and collections |
+| `vocabulary_n5` through `vocabulary_n1` | Noncumulative kanji-coverage bundles |
+| `vocabulary_unclassified` | Words that cannot be classified from the kanji lists |
+| `vocabulary_matching_conflicts` | Word pairs to avoid putting on the same matching board |
 
-| File | Words |
-| --- | ---: |
-| `vocabulary.json` | 300 |
-| `vocabulary-n5.json` | 59 |
-| `vocabulary-n4.json` | 87 |
-| `vocabulary-n3.json` | 61 |
-| `vocabulary-n2.json` | 39 |
-| `vocabulary-n1.json` | 49 |
-| `vocabulary-unclassified.json` | 5 |
+**The level bundles are not JLPT vocabulary lists.** They group words by the
+hardest constituent kanji in this repository's tentative lists. Words with
+unlisted kanji or no kanji are unclassified. The spelling, reading, and sense
+are checked against the dictionary source, but the translations, furigana
+segmentation, and teaching choices are still draft.
 
-**The level files represent inferred kanji coverage, not verified JLPT vocabulary
-levels.** Each word is grouped by the hardest constituent kanji according to this
-repository's existing arrays. Words with unlisted kanji remain unclassified.
-For example, an everyday word can land in a higher group because one character is
-assigned there in the existing arrays. This starter is not an exam syllabus.
+## Build and validate the vocabulary data
 
-All vocabulary and translation review statuses begin as `draft`. Dictionary
-validation checks spelling/reading/sense compatibility; it does not constitute
-native-speaker review of the generated translations or pedagogical choices.
-
-See [the data guide](data/vocabulary/README.md) for the schema, source attribution,
-editing workflow, and matching-conflict rules.
+Requires Node.js 18 or later. No `npm install` is needed for these commands:
 
 ```sh
 npm run build:vocabulary
 npm test
 ```
 
-Building, testing, and refreshing vocabulary requires Node.js 18+ and no installed
-npm dependencies. To refresh the dictionary source, run
-`node scripts/update-vocabulary-source.mjs --release latest`. The existing release
-tools are separate.
-
-## Overview
-
-The schema is layed out as follows:
-
-```text
-                leading character
-                        |
-                -----------------------------
-                |   |   |   |   |   |   |   |
-                a   i   u   e   o   ya  yu  yo
-                |   ...
-            -----------------
-            |       |       |
-          Seion   Dakuon   Handakuon
-            |       ...
-      ---------------
-      |      |      |
-Katakana Hiragana Romaji
-```
-
-Here's a snippet for the `ka` syllable
-
-```json
-"k": {
-  "a": {
-      "Seion": {
-          "Katakana": "カ",
-          "Hiragana": "か",
-          "Romaji": "ka"
-      },
-      "Dakuon": {
-          "Katakana": "ガ",
-          "Hiragana": "が",
-          "Romaji": "ga"
-      }
-  }
-}
-```
-
-## Caveats
-
-- The leading character for the vowel characters (a, i, u, e, o) is '-'.
-- The leading character for the single character representing 'n' is '\*'.
-- Not all characters have Dakuon (&#12441; or Dakuten) counterparts and only 1 set of characters has a Handakuon counterpart (&#12442; or Handakuten)
-- compound characters (Yōon digraphs) are denoted by the keys `ya`, `yu`, and `yo`
-- The kanji in the arrays kanji-n1...n5.json are tentative and not fully verified. Also there's varying info about the JLPT levels and kanji, so please don't use this as a source of truth.
+Edit the curation and source selections rather than the generated bundles. See
+the [vocabulary data guide](data/vocabulary/README.md) for the schema, source
+refresh commands, review workflow, and matching-conflict rules.
 
 ## License
 
-Existing kana/kanji files and code are covered by the [MIT license](LICENSE).
-The new vocabulary data is derived from JMdict and distributed under CC BY-SA 4.0.
-See [LICENSES.md](LICENSES.md) and [the vocabulary attribution](data/vocabulary/NOTICE.md)
-for file scopes and upstream notices.
+The kana and kanji data and repository code are [MIT-licensed](LICENSE). The
+JMdict-derived vocabulary data is [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+See [license scopes](LICENSES.md) and [JMdict attribution](data/vocabulary/NOTICE.md).
