@@ -5,7 +5,11 @@
   "main": "index.js",
   "scripts": {
     "prepare": "husky install",
-    "release": "release-it"
+    "release": "release-it",
+    "build:vocabulary": "node scripts/vocabulary.mjs",
+    "validate:vocabulary": "node scripts/vocabulary.mjs --check",
+    "update:vocabulary-source": "node scripts/update-vocabulary-source.mjs",
+    "test": "npm run validate:vocabulary && node --test tests/*.test.mjs"
   },
   "repository": {
     "type": "git",
@@ -17,7 +21,7 @@
     "json"
   ],
   "author": "Merwan Rodriguez",
-  "license": "CC",
+  "license": "SEE LICENSE IN LICENSES.md",
   "bugs": {
     "url": "https://github.com/merwan7/Japanese-JSON/issues"
   },
