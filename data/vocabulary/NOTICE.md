@@ -19,8 +19,8 @@ The exact release, download URL, dictionary date, and checksums are recorded in
 Changes made for Japanese-JSON:
 
 - Selected 300 word/sense combinations and their Japanese spellings/readings.
-- Added simplified English labels and generated Spanish, German, and Arabic
-  translations. The non-English labels were not imported from JMdict language editions.
+- Added simplified English labels and generated Spanish, German, Arabic, French, Brazilian Portuguese, Korean,
+  Simplified Chinese, and Traditional Chinese translations. The non-English labels were not imported from JMdict language editions.
 - Added furigana segments, stable application IDs, study items, themed collections,
   and inferred kanji-list groupings.
 - Recorded possible matching conflicts.

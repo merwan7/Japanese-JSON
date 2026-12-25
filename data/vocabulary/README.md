@@ -1,8 +1,8 @@
 # Vocabulary data guide
 
 This is a **draft starter corpus**, not a complete dictionary or a verified JLPT
-vocabulary syllabus. It contains 300 entries, 300 study items, 30 themes, and 1,200
-generated meaning labels across `en`, `es`, `de`, and `ar`.
+vocabulary syllabus. It contains 300 entries, 300 study items, 30 themes, and 2,700
+generated meaning labels across `en`, `es`, `de`, `ar`, `fr`, `pt-BR`, `ko`, `zh-Hans`, and `zh-Hant`.
 
 ## Files and exports
 
@@ -197,3 +197,5 @@ and maintain an update process for applications distributing this corpus.
 
 See [NOTICE.md](NOTICE.md) for attribution, changes, and licensing. `build-report.json`
 records counts and classification gaps; it labels the corpus as draft.
+
+The five additional locales are AI-assisted short glosses drafted against the already pinned Japanese spelling, reading, selected sense and English source glosses. Chinese scripts are separately localized (including regional terms), not just character-converted. Review status remains draft pending language-specialist review; all stable IDs, source references, readings and grouping metadata remain unchanged.

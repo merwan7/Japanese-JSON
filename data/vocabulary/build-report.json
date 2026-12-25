@@ -6,9 +6,14 @@
     "en",
     "es",
     "de",
-    "ar"
+    "ar",
+    "fr",
+    "pt-BR",
+    "ko",
+    "zh-Hans",
+    "zh-Hant"
   ],
-  "translationCount": 1200,
+  "translationCount": 2700,
   "dictionarySnapshot": "3.6.2+20261109214828",
   "jlptBasis": "Hardest constituent kanji using repository lists; inferred kanji coverage, not verified vocabulary JLPT levels",
   "countsByLevel": {
@@ -52,6 +57,6 @@
     }
   ],
   "overlappingKanji": [],
-  "conflictCount": 7,
+  "conflictCount": 12,
   "reviewStatus": "draft"
 }

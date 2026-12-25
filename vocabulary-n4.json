@@ -42,6 +42,26 @@
             "ar": {
               "label": "سماء",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "ciel",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "céu",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "하늘",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "天空",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "天空",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -101,6 +121,26 @@
             },
             "ar": {
               "label": "رياح",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "vent",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "vento",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "바람",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "风",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "風",
               "reviewStatus": "draft"
             }
           },
@@ -162,6 +202,26 @@
             "ar": {
               "label": "بحر",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "mer",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "mar",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "바다",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "海",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "海",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -221,6 +281,26 @@
             },
             "ar": {
               "label": "زهرة",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "fleur",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "flor",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "꽃",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "花",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "花",
               "reviewStatus": "draft"
             }
           },
@@ -283,6 +363,26 @@
             "ar": {
               "label": "طعام",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "nourriture",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "comida",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "음식",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "食物",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "食物",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -343,6 +443,26 @@
             },
             "ar": {
               "label": "مشروب",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "boisson",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "bebida",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "음료",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "饮料",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "飲料",
               "reviewStatus": "draft"
             }
           },
@@ -408,6 +528,26 @@
             "ar": {
               "label": "أرز مطبوخ",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "riz cuit",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "arroz cozido",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "밥",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "米饭",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "米飯",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -468,6 +608,26 @@
             "ar": {
               "label": "لحم",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "viande",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "carne",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "고기",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "肉",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "肉",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -527,6 +687,26 @@
             },
             "ar": {
               "label": "سمك",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "poisson",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "peixe",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "생선",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "鱼",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "魚",
               "reviewStatus": "draft"
             }
           },
@@ -592,6 +772,26 @@
             "ar": {
               "label": "شاي",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "thé",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "chá",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "차 (음료)",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "茶",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "茶",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -653,6 +853,26 @@
             },
             "ar": {
               "label": "يد",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "main",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "mão",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "손",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "手",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "手",
               "reviewStatus": "draft"
             }
           },
@@ -716,6 +936,26 @@
             "ar": {
               "label": "قدم",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "pied",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "pé",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "발",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "脚",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "腳",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -778,6 +1018,26 @@
             "ar": {
               "label": "عين",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "œil",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "olho",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "눈",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "眼睛",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "眼睛",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -837,6 +1097,26 @@
             },
             "ar": {
               "label": "فم",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "bouche",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "boca",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "입",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "嘴",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "嘴",
               "reviewStatus": "draft"
             }
           },
@@ -898,6 +1178,26 @@
             "ar": {
               "label": "أخ أكبر",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "frère aîné",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "irmão mais velho",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "형·오빠",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "哥哥",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "哥哥",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -957,6 +1257,26 @@
             },
             "ar": {
               "label": "أخت أكبر",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "sœur aînée",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "irmã mais velha",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "누나·언니",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "姐姐",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "姊姊",
               "reviewStatus": "draft"
             }
           },
@@ -1018,6 +1338,26 @@
             "ar": {
               "label": "أخ أصغر",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "frère cadet",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "irmão mais novo",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "남동생",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "弟弟",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "弟弟",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1077,6 +1417,26 @@
             },
             "ar": {
               "label": "أخت أصغر",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "sœur cadette",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "irmã mais nova",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "여동생",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "妹妹",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "妹妹",
               "reviewStatus": "draft"
             }
           },
@@ -1138,6 +1498,26 @@
             },
             "ar": {
               "label": "عائلة",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "famille",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "família",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "가족",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "家人",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "家人",
               "reviewStatus": "draft"
             }
           },
@@ -1203,6 +1583,26 @@
             "ar": {
               "label": "رضيع",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "bébé",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "bebê",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "아기",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "婴儿",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "嬰兒",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1263,6 +1663,26 @@
             },
             "ar": {
               "label": "طبيب",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "médecin",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "médico(a)",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "의사",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "医生",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "醫生",
               "reviewStatus": "draft"
             }
           },
@@ -1327,6 +1747,26 @@
             "ar": {
               "label": "موظف متجر",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "employé(e) de magasin",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "atendente de loja",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "점원",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "店员",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "店員",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1389,6 +1829,26 @@
             "ar": {
               "label": "موظف شركة",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "employé(e) d’entreprise",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "funcionário de empresa",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "회사원",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "公司职员",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "公司職員",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1448,6 +1908,26 @@
             },
             "ar": {
               "label": "منزل",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "maison",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "casa",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "집",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "房子",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "房子",
               "reviewStatus": "draft"
             }
           },
@@ -1510,6 +1990,26 @@
             "ar": {
               "label": "شركة",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "entreprise",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "empresa",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "회사",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "公司",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "公司",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1569,6 +2069,26 @@
             },
             "ar": {
               "label": "متجر",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "magasin",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "loja",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "가게",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "商店",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "商店",
               "reviewStatus": "draft"
             }
           },
@@ -1631,6 +2151,26 @@
             "ar": {
               "label": "مصرف",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "banque",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "banco",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "은행",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "银行",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "銀行",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1691,6 +2231,26 @@
             },
             "ar": {
               "label": "مستشفى",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "hôpital",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "hospital",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "병원",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "医院",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "醫院",
               "reviewStatus": "draft"
             }
           },
@@ -1754,6 +2314,26 @@
             "ar": {
               "label": "مكتبة",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "bibliothèque",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "biblioteca",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "도서관",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "图书馆",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "圖書館",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1813,6 +2393,26 @@
             },
             "ar": {
               "label": "بلدة",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "ville",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "cidade",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "마을",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "城镇",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "城鎮",
               "reviewStatus": "draft"
             }
           },
@@ -1876,6 +2476,26 @@
             "ar": {
               "label": "محطة القطار",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "gare",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "estação de trem",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "기차역",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "火车站",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "火車站",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1938,6 +2558,26 @@
             "ar": {
               "label": "دراجة هوائية",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "vélo",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "bicicleta",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "자전거",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "自行车",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "腳踏車",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1997,6 +2637,26 @@
             },
             "ar": {
               "label": "طريق",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "route",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "caminho",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "길",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "道路",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "道路",
               "reviewStatus": "draft"
             }
           },
@@ -2058,6 +2718,26 @@
             },
             "ar": {
               "label": "خريطة",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "carte",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "mapa",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "지도",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "地图",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "地圖",
               "reviewStatus": "draft"
             }
           },
@@ -2123,6 +2803,26 @@
             "ar": {
               "label": "ضوء",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "lumière",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "luz",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "빛",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "光亮",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "光亮",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2183,6 +2883,26 @@
             },
             "ar": {
               "label": "مدخل",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "entrée",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "entrada",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "입구",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "入口",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "入口",
               "reviewStatus": "draft"
             }
           },
@@ -2245,6 +2965,26 @@
             "ar": {
               "label": "مخرج",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "sortie",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "saída",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "출구",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "出口",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "出口",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2304,6 +3044,26 @@
             },
             "ar": {
               "label": "ورق",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "papier",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "papel",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "종이",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "纸",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "紙",
               "reviewStatus": "draft"
             }
           },
@@ -2366,6 +3126,26 @@
             "ar": {
               "label": "ساعة",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "horloge",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "relógio",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "시계",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "钟表",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "鐘錶",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2426,6 +3206,26 @@
             },
             "ar": {
               "label": "صورة فوتوغرافية",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "photo",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "foto",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "사진",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "照片",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "照片",
               "reviewStatus": "draft"
             }
           },
@@ -2488,6 +3288,26 @@
             "ar": {
               "label": "غدًا",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "demain",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "amanhã",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "내일",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "明天",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "明天",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2547,6 +3367,26 @@
             },
             "ar": {
               "label": "صباح",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "matin",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "manhã",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "아침",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "早晨",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "早晨",
               "reviewStatus": "draft"
             }
           },
@@ -2608,6 +3448,26 @@
             "ar": {
               "label": "ظهر",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "midi",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "meio-dia",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "정오",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "中午",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "中午",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2667,6 +3527,26 @@
             },
             "ar": {
               "label": "ليل",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "nuit",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "noite",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "밤",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "夜晚",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "夜晚",
               "reviewStatus": "draft"
             }
           },
@@ -2730,6 +3610,26 @@
             "ar": {
               "label": "الاثنين",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "lundi",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "segunda-feira",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "월요일",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "星期一",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "星期一",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2791,6 +3691,26 @@
             },
             "ar": {
               "label": "الثلاثاء",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "mardi",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "terça-feira",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "화요일",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "星期二",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "星期二",
               "reviewStatus": "draft"
             }
           },
@@ -2854,6 +3774,26 @@
             "ar": {
               "label": "الأربعاء",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "mercredi",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "quarta-feira",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "수요일",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "星期三",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "星期三",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2915,6 +3855,26 @@
             },
             "ar": {
               "label": "الخميس",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "jeudi",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "quinta-feira",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "목요일",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "星期四",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "星期四",
               "reviewStatus": "draft"
             }
           },
@@ -2978,6 +3938,26 @@
             "ar": {
               "label": "الجمعة",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "vendredi",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "sexta-feira",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "금요일",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "星期五",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "星期五",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3040,6 +4020,26 @@
             "ar": {
               "label": "السبت",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "samedi",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "sábado",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "토요일",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "星期六",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "星期六",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3101,6 +4101,26 @@
             "ar": {
               "label": "الأحد",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "dimanche",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "domingo",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "일요일",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "星期日",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "星期日",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3161,6 +4181,26 @@
             },
             "ar": {
               "label": "العام الماضي",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "l’an dernier",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "ano passado",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "작년",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "去年",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "去年",
               "reviewStatus": "draft"
             }
           },
@@ -3225,6 +4265,26 @@
             },
             "ar": {
               "label": "يشرب",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "boire",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "beber",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "마시다",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "喝",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "喝",
               "reviewStatus": "draft"
             }
           },
@@ -3292,6 +4352,26 @@
             "ar": {
               "label": "يشتري",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "acheter",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "comprar",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "사다",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "买",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "買",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3355,6 +4435,26 @@
             },
             "ar": {
               "label": "يعود إلى المنزل",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "rentrer chez soi",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "voltar para casa",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "집에 돌아가다",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "回家",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "回家",
               "reviewStatus": "draft"
             }
           },
@@ -3420,6 +4520,26 @@
             "ar": {
               "label": "ينهض",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "se lever",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "levantar-se",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "일어나다",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "起床",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "起床",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3483,6 +4603,26 @@
             },
             "ar": {
               "label": "يمشي",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "marcher",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "caminhar",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "걷다",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "走路",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "走路",
               "reviewStatus": "draft"
             }
           },
@@ -3548,6 +4688,26 @@
             "ar": {
               "label": "يركض",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "courir",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "correr",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "달리다",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "跑",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "跑",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3611,6 +4771,26 @@
             },
             "ar": {
               "label": "ينتظر",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "attendre",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "esperar",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "기다리다",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "等待",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "等待",
               "reviewStatus": "draft"
             }
           },
@@ -3676,6 +4856,26 @@
             "ar": {
               "label": "جديد",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "nouveau",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "novo",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "새롭다",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "新的",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "新的",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3739,6 +4939,26 @@
             },
             "ar": {
               "label": "قديم",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "ancien",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "velho",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "오래되다",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "旧的",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "舊的",
               "reviewStatus": "draft"
             }
           },
@@ -3806,6 +5026,26 @@
             "ar": {
               "label": "رخيص",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "bon marché",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "barato",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "싸다",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "便宜",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "便宜",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3865,6 +5105,26 @@
             },
             "ar": {
               "label": "ربيع",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "printemps",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "primavera",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "봄",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "春天",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "春天",
               "reviewStatus": "draft"
             }
           },
@@ -3926,6 +5186,26 @@
             "ar": {
               "label": "صيف",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "été",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "verão",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "여름",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "夏天",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "夏天",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3986,6 +5266,26 @@
             "ar": {
               "label": "خريف",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "automne",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "outono",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "가을",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "秋天",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "秋天",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -4045,6 +5345,26 @@
             },
             "ar": {
               "label": "شتاء",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "hiver",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "inverno",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "겨울",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "冬天",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "冬天",
               "reviewStatus": "draft"
             }
           },
@@ -4107,6 +5427,26 @@
             "ar": {
               "label": "إعصار مداري",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "typhon",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "tufão",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "태풍",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "台风",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "颱風",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -4167,6 +5507,26 @@
             },
             "ar": {
               "label": "تسوق",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "achats",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "compras",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "쇼핑",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "购物",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "購物",
               "reviewStatus": "draft"
             }
           },
@@ -4229,6 +5589,26 @@
             "ar": {
               "label": "طبخ",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "cuisine",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "culinária",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "요리",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "烹饪",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "烹飪",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -4288,6 +5668,26 @@
             },
             "ar": {
               "label": "ملابس",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "vêtements",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "roupas",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "옷",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "衣服",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "衣服",
               "reviewStatus": "draft"
             }
           },
@@ -4350,6 +5750,26 @@
             "ar": {
               "label": "سترة",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "veste",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "jaqueta",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "겉옷",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "外套",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "外套",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -4410,6 +5830,26 @@
             },
             "ar": {
               "label": "ملابس داخلية",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "sous-vêtements",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "roupa íntima",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "속옷",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "内衣",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "內衣",
               "reviewStatus": "draft"
             }
           },
@@ -4472,6 +5912,26 @@
             "ar": {
               "label": "مرض",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "maladie",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "doença",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "질병",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "疾病",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "疾病",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -4532,6 +5992,26 @@
             },
             "ar": {
               "label": "دراسة",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "étude",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "estudo",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "공부",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "学习",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "學習",
               "reviewStatus": "draft"
             }
           },
@@ -4594,6 +6074,26 @@
             "ar": {
               "label": "امتحان",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "examen",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "prova",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "시험",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "考试",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "考試",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -4654,6 +6154,26 @@
             },
             "ar": {
               "label": "سؤال",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "question",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "pergunta",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "질문",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "问题",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "問題",
               "reviewStatus": "draft"
             }
           },
@@ -4719,6 +6239,26 @@
             "ar": {
               "label": "إجابة",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "réponse",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "resposta",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "답",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "答案",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "答案",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -4779,6 +6319,26 @@
             },
             "ar": {
               "label": "نطق",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "prononciation",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "pronúncia",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "발음",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "发音",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "發音",
               "reviewStatus": "draft"
             }
           },
@@ -4841,6 +6401,26 @@
             "ar": {
               "label": "عمل",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "travail",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "trabalho",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "일",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "工作",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "工作",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -4901,6 +6481,26 @@
             },
             "ar": {
               "label": "خطة",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "plan",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "plano",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "계획",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "计划",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "計畫",
               "reviewStatus": "draft"
             }
           },
@@ -4963,6 +6563,26 @@
             "ar": {
               "label": "رسالة",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "lettre",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "carta",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "편지",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "信件",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "信件",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -5024,6 +6644,26 @@
             "ar": {
               "label": "محادثة",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "conversation",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "conversa",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "대화",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "对话",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "對話",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -5084,6 +6724,26 @@
             },
             "ar": {
               "label": "رأي",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "avis",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "opinião",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "의견",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "意见",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "意見",
               "reviewStatus": "draft"
             }
           },
@@ -5150,6 +6810,26 @@
             "ar": {
               "label": "شعور",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "sentiment",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "sentimento",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "기분",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "感受",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "感受",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -5210,6 +6890,26 @@
             },
             "ar": {
               "label": "قلق",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "anxiété",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "ansiedade",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "불안",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "不安",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "不安",
               "reviewStatus": "draft"
             }
           },
@@ -5272,6 +6972,26 @@
             "ar": {
               "label": "اطمئنان",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "tranquillité d’esprit",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "tranquilidade",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "안심",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "安心",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "安心",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -5332,6 +7052,26 @@
             },
             "ar": {
               "label": "مجتمع",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "société",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "sociedade",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "사회",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "社会",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "社會",
               "reviewStatus": "draft"
             }
           },
@@ -7488,7 +9228,12 @@
         "en": "Nature",
         "es": "Naturaleza",
         "de": "Natur",
-        "ar": "الطبيعة"
+        "ar": "الطبيعة",
+        "fr": "Nature",
+        "pt-BR": "Natureza",
+        "ko": "자연",
+        "zh-Hans": "大自然",
+        "zh-Hant": "大自然"
       },
       "studyItemIds": [
         "study.sora.sky",
@@ -7503,7 +9248,12 @@
         "en": "Food and drink",
         "es": "Comida y bebida",
         "de": "Essen und Trinken",
-        "ar": "الطعام والشراب"
+        "ar": "الطعام والشراب",
+        "fr": "Alimentation et boissons",
+        "pt-BR": "Comidas e bebidas",
+        "ko": "음식과 음료",
+        "zh-Hans": "食物与饮料",
+        "zh-Hant": "食物與飲料"
       },
       "studyItemIds": [
         "study.tabemono.food",
@@ -7520,7 +9270,12 @@
         "en": "The body",
         "es": "El cuerpo",
         "de": "Der Körper",
-        "ar": "الجسم"
+        "ar": "الجسم",
+        "fr": "Le corps",
+        "pt-BR": "O corpo",
+        "ko": "몸",
+        "zh-Hans": "身体",
+        "zh-Hant": "身體"
       },
       "studyItemIds": [
         "study.te.hand",
@@ -7535,7 +9290,12 @@
         "en": "Family",
         "es": "Familia",
         "de": "Familie",
-        "ar": "العائلة"
+        "ar": "العائلة",
+        "fr": "Famille",
+        "pt-BR": "Família",
+        "ko": "가족",
+        "zh-Hans": "家庭",
+        "zh-Hant": "家庭"
       },
       "studyItemIds": [
         "study.ani.older-brother",
@@ -7552,7 +9312,12 @@
         "en": "People",
         "es": "Personas",
         "de": "Menschen",
-        "ar": "الناس"
+        "ar": "الناس",
+        "fr": "Personnes",
+        "pt-BR": "Pessoas",
+        "ko": "사람",
+        "zh-Hans": "人物",
+        "zh-Hant": "人物"
       },
       "studyItemIds": [
         "study.isha.doctor",
@@ -7566,7 +9331,12 @@
         "en": "Places",
         "es": "Lugares",
         "de": "Orte",
-        "ar": "الأماكن"
+        "ar": "الأماكن",
+        "fr": "Lieux",
+        "pt-BR": "Lugares",
+        "ko": "장소",
+        "zh-Hans": "地点",
+        "zh-Hant": "地點"
       },
       "studyItemIds": [
         "study.ie.house",
@@ -7584,7 +9354,12 @@
         "en": "Getting around",
         "es": "Desplazarse",
         "de": "Unterwegs",
-        "ar": "التنقل"
+        "ar": "التنقل",
+        "fr": "Se déplacer",
+        "pt-BR": "Transporte",
+        "ko": "교통",
+        "zh-Hans": "出行",
+        "zh-Hant": "交通"
       },
       "studyItemIds": [
         "study.eki.train-station",
@@ -7599,7 +9374,12 @@
         "en": "Around the house",
         "es": "En casa",
         "de": "Zu Hause",
-        "ar": "في المنزل"
+        "ar": "في المنزل",
+        "fr": "À la maison",
+        "pt-BR": "Em casa",
+        "ko": "집 안",
+        "zh-Hans": "家居",
+        "zh-Hant": "居家"
       },
       "studyItemIds": [
         "study.akari.light",
@@ -7613,7 +9393,12 @@
         "en": "Everyday objects",
         "es": "Objetos cotidianos",
         "de": "Alltagsgegenstände",
-        "ar": "أشياء يومية"
+        "ar": "أشياء يومية",
+        "fr": "Objets du quotidien",
+        "pt-BR": "Objetos do dia a dia",
+        "ko": "일상 물건",
+        "zh-Hans": "日常用品",
+        "zh-Hant": "日常用品"
       },
       "studyItemIds": [
         "study.kami.paper",
@@ -7627,7 +9412,12 @@
         "en": "Time",
         "es": "El tiempo",
         "de": "Zeit",
-        "ar": "الوقت"
+        "ar": "الوقت",
+        "fr": "Temps",
+        "pt-BR": "Tempo",
+        "ko": "시간",
+        "zh-Hans": "时间",
+        "zh-Hant": "時間"
       },
       "studyItemIds": [
         "study.ashita.tomorrow",
@@ -7642,7 +9432,12 @@
         "en": "The calendar",
         "es": "El calendario",
         "de": "Der Kalender",
-        "ar": "التقويم"
+        "ar": "التقويم",
+        "fr": "Calendrier",
+        "pt-BR": "Calendário",
+        "ko": "달력",
+        "zh-Hans": "日历",
+        "zh-Hant": "日曆"
       },
       "studyItemIds": [
         "study.getsuyoubi.monday",
@@ -7661,7 +9456,12 @@
         "en": "Everyday actions",
         "es": "Acciones cotidianas",
         "de": "Alltagshandlungen",
-        "ar": "أفعال يومية"
+        "ar": "أفعال يومية",
+        "fr": "Actions quotidiennes",
+        "pt-BR": "Ações cotidianas",
+        "ko": "일상 동작",
+        "zh-Hans": "日常动作",
+        "zh-Hant": "日常動作"
       },
       "studyItemIds": [
         "study.nomu.to-drink",
@@ -7674,7 +9474,12 @@
         "en": "Daily life",
         "es": "Vida diaria",
         "de": "Tagesablauf",
-        "ar": "الحياة اليومية"
+        "ar": "الحياة اليومية",
+        "fr": "Vie quotidienne",
+        "pt-BR": "Vida cotidiana",
+        "ko": "일상생활",
+        "zh-Hans": "日常生活",
+        "zh-Hant": "日常生活"
       },
       "studyItemIds": [
         "study.kaeru.to-return-home",
@@ -7690,7 +9495,12 @@
         "en": "Describing things",
         "es": "Describir cosas",
         "de": "Dinge beschreiben",
-        "ar": "وصف الأشياء"
+        "ar": "وصف الأشياء",
+        "fr": "Décrire les choses",
+        "pt-BR": "Descrever coisas",
+        "ko": "특징과 상태",
+        "zh-Hans": "事物描述",
+        "zh-Hant": "事物描述"
       },
       "studyItemIds": [
         "study.atarashii.new",
@@ -7704,7 +9514,12 @@
         "en": "Seasons and weather",
         "es": "Estaciones y tiempo",
         "de": "Jahreszeiten und Wetter",
-        "ar": "الفصول والطقس"
+        "ar": "الفصول والطقس",
+        "fr": "Saisons et météo",
+        "pt-BR": "Estações e clima",
+        "ko": "계절과 날씨",
+        "zh-Hans": "季节与天气",
+        "zh-Hant": "季節與天氣"
       },
       "studyItemIds": [
         "study.haru.spring",
@@ -7720,7 +9535,12 @@
         "en": "Shopping",
         "es": "Compras",
         "de": "Einkaufen",
-        "ar": "التسوق"
+        "ar": "التسوق",
+        "fr": "Achats",
+        "pt-BR": "Compras",
+        "ko": "쇼핑",
+        "zh-Hans": "购物",
+        "zh-Hant": "購物"
       },
       "studyItemIds": [
         "study.kaimono.shopping"
@@ -7732,7 +9552,12 @@
         "en": "In the kitchen",
         "es": "En la cocina",
         "de": "In der Küche",
-        "ar": "في المطبخ"
+        "ar": "في المطبخ",
+        "fr": "Dans la cuisine",
+        "pt-BR": "Na cozinha",
+        "ko": "주방",
+        "zh-Hans": "厨房",
+        "zh-Hant": "廚房"
       },
       "studyItemIds": [
         "study.ryouri.cooking"
@@ -7744,7 +9569,12 @@
         "en": "Clothes and care",
         "es": "Ropa y cuidado",
         "de": "Kleidung und Pflege",
-        "ar": "الملابس والعناية بها"
+        "ar": "الملابس والعناية بها",
+        "fr": "Vêtements et entretien",
+        "pt-BR": "Roupas e cuidados",
+        "ko": "옷과 관리",
+        "zh-Hans": "服装与护理",
+        "zh-Hant": "服裝與保養"
       },
       "studyItemIds": [
         "study.fuku.clothes",
@@ -7758,7 +9588,12 @@
         "en": "Health and care",
         "es": "Salud y cuidados",
         "de": "Gesundheit und Pflege",
-        "ar": "الصحة والرعاية"
+        "ar": "الصحة والرعاية",
+        "fr": "Santé et soins",
+        "pt-BR": "Saúde e cuidados",
+        "ko": "건강과 치료",
+        "zh-Hans": "健康与护理",
+        "zh-Hant": "健康與照護"
       },
       "studyItemIds": [
         "study.byouki.illness"
@@ -7770,7 +9605,12 @@
         "en": "Learning and study",
         "es": "Aprendizaje y estudio",
         "de": "Lernen und Studium",
-        "ar": "التعلم والدراسة"
+        "ar": "التعلم والدراسة",
+        "fr": "Apprentissage et étude",
+        "pt-BR": "Aprendizado e estudo",
+        "ko": "학습과 공부",
+        "zh-Hans": "学习与研究",
+        "zh-Hant": "學習與研讀"
       },
       "studyItemIds": [
         "study.benkyou.study",
@@ -7786,7 +9626,12 @@
         "en": "Work and projects",
         "es": "Trabajo y proyectos",
         "de": "Arbeit und Projekte",
-        "ar": "العمل والمشاريع"
+        "ar": "العمل والمشاريع",
+        "fr": "Travail et projets",
+        "pt-BR": "Trabalho e projetos",
+        "ko": "일과 프로젝트",
+        "zh-Hans": "工作与项目",
+        "zh-Hant": "工作與專案"
       },
       "studyItemIds": [
         "study.shigoto.work",
@@ -7799,7 +9644,12 @@
         "en": "Communication",
         "es": "Comunicación",
         "de": "Kommunikation",
-        "ar": "التواصل"
+        "ar": "التواصل",
+        "fr": "Communication",
+        "pt-BR": "Comunicação",
+        "ko": "의사소통",
+        "zh-Hans": "沟通",
+        "zh-Hant": "溝通"
       },
       "studyItemIds": [
         "study.tegami.letter",
@@ -7813,7 +9663,12 @@
         "en": "Feelings and wishes",
         "es": "Sentimientos y deseos",
         "de": "Gefühle und Wünsche",
-        "ar": "المشاعر والأمنيات"
+        "ar": "المشاعر والأمنيات",
+        "fr": "Sentiments et souhaits",
+        "pt-BR": "Sentimentos e desejos",
+        "ko": "감정과 소망",
+        "zh-Hans": "情感与愿望",
+        "zh-Hant": "情感與願望"
       },
       "studyItemIds": [
         "study.kimochi.feeling",
@@ -7827,7 +9682,12 @@
         "en": "Society and public life",
         "es": "Sociedad y vida pública",
         "de": "Gesellschaft und öffentliches Leben",
-        "ar": "المجتمع والحياة العامة"
+        "ar": "المجتمع والحياة العامة",
+        "fr": "Société et vie publique",
+        "pt-BR": "Sociedade e vida pública",
+        "ko": "사회와 공적 생활",
+        "zh-Hans": "社会与公共生活",
+        "zh-Hant": "社會與公共生活"
       },
       "studyItemIds": [
         "study.shakai.society"

@@ -3,6 +3,15 @@
   "description": "Do not put both listed study items on the same board for this mode/locale. This checks dictionary reading overlaps and identical labels, not all semantic ambiguity.",
   "conflicts": [
     {
+      "mode": "meaningMatch",
+      "locale": "ko",
+      "studyItemIds": [
+        "study.yuki.snow",
+        "study.me.eye"
+      ],
+      "reason": "Shared spelling or identical normalized meaning labels"
+    },
+    {
       "mode": "readingMatch",
       "studyItemIds": [
         "study.hana.flower",
@@ -16,6 +25,24 @@
       "studyItemIds": [
         "study.tabemono.food",
         "study.taberu.to-eat"
+      ],
+      "reason": "Shared spelling or identical normalized meaning labels"
+    },
+    {
+      "mode": "meaningMatch",
+      "locale": "ko",
+      "studyItemIds": [
+        "study.ha.tooth",
+        "study.ni.two"
+      ],
+      "reason": "Shared spelling or identical normalized meaning labels"
+    },
+    {
+      "mode": "meaningMatch",
+      "locale": "ko",
+      "studyItemIds": [
+        "study.ichi.one",
+        "study.shigoto.work"
       ],
       "reason": "Shared spelling or identical normalized meaning labels"
     },
@@ -50,6 +77,24 @@
       "studyItemIds": [
         "study.ashita.tomorrow",
         "study.asa.morning"
+      ],
+      "reason": "Shared spelling or identical normalized meaning labels"
+    },
+    {
+      "mode": "meaningMatch",
+      "locale": "zh-Hans",
+      "studyItemIds": [
+        "study.hataraku.to-work",
+        "study.shigoto.work"
+      ],
+      "reason": "Shared spelling or identical normalized meaning labels"
+    },
+    {
+      "mode": "meaningMatch",
+      "locale": "zh-Hant",
+      "studyItemIds": [
+        "study.hataraku.to-work",
+        "study.shigoto.work"
       ],
       "reason": "Shared spelling or identical normalized meaning labels"
     },

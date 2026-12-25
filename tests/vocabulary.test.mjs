@@ -82,7 +82,7 @@ test("matching conflicts include homophones, alternate readings, and localized d
   assert(has("meaningMatch", "study.ashita.tomorrow", "study.asa.morning", "es"));
   assert(has("meaningMatch", "study.ashita.tomorrow", "study.asa.morning", "de"));
   assert(has("readingMatch", "study.sentaku.laundry", "study.sentaku-choice.choice"));
-  const labels = (word) => ({ en: word, es: word, de: word, ar: word });
+  const labels = (word) => Object.fromEntries(["en", "es", "de", "ar", "fr", "pt-BR", "ko", "zh-Hans", "zh-Hant"].map(locale => [locale, word]));
   assert.equal(matchingConflicts([
     { id: "a", written: "水", reading: "みず", acceptedReadings: ["みず"], labels: labels("water") },
     { id: "b", written: "山", reading: "やま", acceptedReadings: ["やま"], labels: labels("mountain") },
@@ -108,4 +108,23 @@ test("expanded vocabulary preserves deliberately selected later dictionary sense
     const selection = selections[id];
     assert(selection.glosses.includes(sourceGloss));
   }
+});
+
+test("all nine locale labels and theme titles are present and draft provenance is retained", () => {
+  const locales = ["en", "es", "de", "ar", "fr", "pt-BR", "ko", "zh-Hans", "zh-Hant"];
+  const report = outputs["data/vocabulary/build-report.json"];
+  assert.deepEqual(report.locales, locales);
+  assert.equal(report.translationCount, curatedCount * locales.length);
+  for (const word of bundle.vocabulary) {
+    const labels = word.senses[0].translations;
+    assert.deepEqual(Object.keys(labels), locales);
+    for (const locale of locales) assert(labels[locale].label.trim());
+    for (const locale of locales.slice(4)) assert.equal(labels[locale].reviewStatus, "draft");
+  }
+  for (const theme of bundle.collections) assert.deepEqual(Object.keys(theme.titles), locales);
+  const airplane = bundle.vocabulary.find(v => v.id === "vocab.hikouki").senses[0].translations;
+  assert.deepEqual(locales.slice(4).map(locale => airplane[locale].label), ["avion", "avião", "비행기", "飞机", "飛機"]);
+  const bicycle = bundle.vocabulary.find(v => v.id === "vocab.jitensha").senses[0].translations;
+  assert.equal(bicycle["zh-Hans"].label, "自行车");
+  assert.equal(bicycle["zh-Hant"].label, "腳踏車");
 });

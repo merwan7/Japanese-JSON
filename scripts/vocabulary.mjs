@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 const SCRIPT = fileURLToPath(import.meta.url);
 const ROOT = path.resolve(path.dirname(SCRIPT), "..");
 const DIR = "data/vocabulary";
-const LOCALES = ["en", "es", "de", "ar"];
+const LOCALES = ["en", "es", "de", "ar", "fr", "pt-BR", "ko", "zh-Hans", "zh-Hant"];
 const LEVELS = ["N5", "N4", "N3", "N2", "N1"];
 const read = (file) => JSON.parse(fs.readFileSync(path.join(ROOT, file), "utf8"));
 const sha = (buffer) => crypto.createHash("sha256").update(buffer).digest("hex");

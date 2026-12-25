@@ -43,6 +43,26 @@
             "ar": {
               "label": "كرسي",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "chaise",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "cadeira",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "의자",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "椅子",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "椅子",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -103,6 +123,26 @@
             "ar": {
               "label": "مفتاح",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "clé",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "chave",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "열쇠",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "钥匙",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "鑰匙",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -162,6 +202,26 @@
             },
             "ar": {
               "label": "حقيبة",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "sac",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "bolsa",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "가방",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "包",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "包包",
               "reviewStatus": "draft"
             }
           },
@@ -225,6 +285,26 @@
             "ar": {
               "label": "قدر",
               "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "casserole",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "panela",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "냄비",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "锅",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "鍋",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -284,6 +364,26 @@
             },
             "ar": {
               "label": "كم",
+              "reviewStatus": "draft"
+            },
+            "fr": {
+              "label": "manche",
+              "reviewStatus": "draft"
+            },
+            "pt-BR": {
+              "label": "manga",
+              "reviewStatus": "draft"
+            },
+            "ko": {
+              "label": "소매",
+              "reviewStatus": "draft"
+            },
+            "zh-Hans": {
+              "label": "袖子",
+              "reviewStatus": "draft"
+            },
+            "zh-Hant": {
+              "label": "袖子",
               "reviewStatus": "draft"
             }
           },
@@ -438,7 +538,12 @@
         "en": "Around the house",
         "es": "En casa",
         "de": "Zu Hause",
-        "ar": "في المنزل"
+        "ar": "في المنزل",
+        "fr": "À la maison",
+        "pt-BR": "Em casa",
+        "ko": "집 안",
+        "zh-Hans": "家居",
+        "zh-Hant": "居家"
       },
       "studyItemIds": [
         "study.isu.chair",
@@ -451,7 +556,12 @@
         "en": "Everyday objects",
         "es": "Objetos cotidianos",
         "de": "Alltagsgegenstände",
-        "ar": "أشياء يومية"
+        "ar": "أشياء يومية",
+        "fr": "Objets du quotidien",
+        "pt-BR": "Objetos do dia a dia",
+        "ko": "일상 물건",
+        "zh-Hans": "日常用品",
+        "zh-Hant": "日常用品"
       },
       "studyItemIds": [
         "study.kaban.bag"
@@ -463,7 +573,12 @@
         "en": "In the kitchen",
         "es": "En la cocina",
         "de": "In der Küche",
-        "ar": "في المطبخ"
+        "ar": "في المطبخ",
+        "fr": "Dans la cuisine",
+        "pt-BR": "Na cozinha",
+        "ko": "주방",
+        "zh-Hans": "厨房",
+        "zh-Hant": "廚房"
       },
       "studyItemIds": [
         "study.nabe.cooking-pot"
@@ -475,7 +590,12 @@
         "en": "Clothes and care",
         "es": "Ropa y cuidado",
         "de": "Kleidung und Pflege",
-        "ar": "الملابس والعناية بها"
+        "ar": "الملابس والعناية بها",
+        "fr": "Vêtements et entretien",
+        "pt-BR": "Roupas e cuidados",
+        "ko": "옷과 관리",
+        "zh-Hans": "服装与护理",
+        "zh-Hant": "服裝與保養"
       },
       "studyItemIds": [
         "study.sode.sleeve"

@@ -17,7 +17,7 @@ You can use this data by installing it from npm like this:
 ## Vocabulary for learning games
 
 The repository now includes a draft vocabulary dataset with 300 words, 30 themed
-collections, and English, Spanish, German, and Arabic meaning labels. Each word has
+collections, and English, Spanish, German, Arabic, French, Brazilian Portuguese, Korean, Simplified Chinese, and Traditional Chinese meaning labels. Each word has
 an explicitly selected spelling, kana reading, furigana, and dictionary sense.
 Topics span daily life, shopping, health, work, society, reasoning, and negotiation.
 
