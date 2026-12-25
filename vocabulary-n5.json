@@ -1979,27 +1979,27 @@
           "partOfSpeech": "noun",
           "translations": {
             "en": {
-              "label": "train",
+              "label": "electric train",
               "reviewStatus": "draft"
             },
             "es": {
-              "label": "tren",
+              "label": "tren eléctrico",
               "reviewStatus": "draft"
             },
             "de": {
-              "label": "Zug",
+              "label": "elektrischer Zug",
               "reviewStatus": "draft"
             },
             "ar": {
-              "label": "قطار",
+              "label": "قطار كهربائي",
               "reviewStatus": "draft"
             },
             "fr": {
-              "label": "train",
+              "label": "train électrique",
               "reviewStatus": "draft"
             },
             "pt-BR": {
-              "label": "trem",
+              "label": "trem elétrico",
               "reviewStatus": "draft"
             },
             "ko": {
@@ -2007,11 +2007,11 @@
               "reviewStatus": "draft"
             },
             "zh-Hans": {
-              "label": "电车",
+              "label": "电动列车",
               "reviewStatus": "draft"
             },
             "zh-Hant": {
-              "label": "電車",
+              "label": "電聯車",
               "reviewStatus": "draft"
             }
           },

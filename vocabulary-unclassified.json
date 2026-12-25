@@ -355,7 +355,7 @@
               "reviewStatus": "draft"
             },
             "es": {
-              "label": "manga",
+              "label": "manga (ropa)",
               "reviewStatus": "draft"
             },
             "de": {
@@ -363,15 +363,15 @@
               "reviewStatus": "draft"
             },
             "ar": {
-              "label": "كم",
+              "label": "كُمّ",
               "reviewStatus": "draft"
             },
             "fr": {
-              "label": "manche",
+              "label": "manche (vêtement)",
               "reviewStatus": "draft"
             },
             "pt-BR": {
-              "label": "manga",
+              "label": "manga (roupa)",
               "reviewStatus": "draft"
             },
             "ko": {

@@ -441,7 +441,7 @@
               "reviewStatus": "draft"
             },
             "ar": {
-              "label": "سن",
+              "label": "سِنّ",
               "reviewStatus": "draft"
             },
             "fr": {
@@ -529,7 +529,7 @@
               "reviewStatus": "draft"
             },
             "pt-BR": {
-              "label": "dedo",
+              "label": "dedo da mão",
               "reviewStatus": "draft"
             },
             "ko": {
@@ -2328,7 +2328,7 @@
               "reviewStatus": "draft"
             },
             "ar": {
-              "label": "تخفيض",
+              "label": "خصم",
               "reviewStatus": "draft"
             },
             "fr": {
@@ -3322,7 +3322,7 @@
               "reviewStatus": "draft"
             },
             "zh-Hant": {
-              "label": "行程",
+              "label": "日程安排",
               "reviewStatus": "draft"
             }
           },
@@ -3804,11 +3804,11 @@
               "reviewStatus": "draft"
             },
             "zh-Hans": {
-              "label": "商量",
+              "label": "咨询",
               "reviewStatus": "draft"
             },
             "zh-Hant": {
-              "label": "商量",
+              "label": "諮詢",
               "reviewStatus": "draft"
             }
           },

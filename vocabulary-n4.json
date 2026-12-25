@@ -678,7 +678,7 @@
               "reviewStatus": "draft"
             },
             "es": {
-              "label": "pescado",
+              "label": "pez / pescado",
               "reviewStatus": "draft"
             },
             "de": {
@@ -698,7 +698,7 @@
               "reviewStatus": "draft"
             },
             "ko": {
-              "label": "생선",
+              "label": "물고기·생선",
               "reviewStatus": "draft"
             },
             "zh-Hans": {
@@ -1256,7 +1256,7 @@
               "reviewStatus": "draft"
             },
             "ar": {
-              "label": "أخت أكبر",
+              "label": "أخت كبرى",
               "reviewStatus": "draft"
             },
             "fr": {
@@ -1416,7 +1416,7 @@
               "reviewStatus": "draft"
             },
             "ar": {
-              "label": "أخت أصغر",
+              "label": "أخت صغرى",
               "reviewStatus": "draft"
             },
             "fr": {
@@ -1737,7 +1737,7 @@
               "reviewStatus": "draft"
             },
             "es": {
-              "label": "dependiente de tienda",
+              "label": "empleado de tienda",
               "reviewStatus": "draft"
             },
             "de": {

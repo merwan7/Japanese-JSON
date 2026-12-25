@@ -24,7 +24,7 @@
         ["nomimono", "飲み物", "のみもの", "noun", "drink", "bebida", "Getränk", "مشروب", "boisson", "bebida", "음료", "饮料", "飲料"],
         ["gohan", "ご飯", "ごはん", "noun", "cooked rice", "arroz cocido", "gekochter Reis", "أرز مطبوخ", "riz cuit", "arroz cozido", "밥", "米饭", "米飯"],
         ["niku", "肉", "にく", "noun", "meat", "carne", "Fleisch", "لحم", "viande", "carne", "고기", "肉", "肉"],
-        ["sakana", "魚", "さかな", "noun", "fish", "pescado", "Fisch", "سمك", "poisson", "peixe", "생선", "鱼", "魚"],
+        ["sakana", "魚", "さかな", "noun", "fish", "pez / pescado", "Fisch", "سمك", "poisson", "peixe", "물고기·생선", "鱼", "魚"],
         ["tamago", "卵", "たまご", "noun", "egg", "huevo", "Ei", "بيضة", "œuf", "ovo", "달걀", "蛋", "蛋"],
         ["gyuunyuu", "牛乳", "ぎゅうにゅう", "noun", "milk", "leche", "Milch", "حليب", "lait", "leite", "우유", "牛奶", "牛奶"],
         ["yasai", "野菜", "やさい", "noun", "vegetables", "verduras", "Gemüse", "خضروات", "légumes", "verduras e legumes", "채소", "蔬菜", "蔬菜"],
@@ -43,8 +43,8 @@
         ["hana-nose", "鼻", "はな", "noun", "nose", "nariz", "Nase", "أنف", "nez", "nariz", "코", "鼻子", "鼻子"],
         ["atama", "頭", "あたま", "noun", "head", "cabeza", "Kopf", "رأس", "tête", "cabeça", "머리", "头", "頭"],
         ["kao", "顔", "かお", "noun", "face", "cara", "Gesicht", "وجه", "visage", "rosto", "얼굴", "脸", "臉"],
-        ["ha", "歯", "は", "noun", "tooth", "diente", "Zahn", "سن", "dent", "dente", "이", "牙齿", "牙齒"],
-        ["yubi", "指", "ゆび", "noun", "finger", "dedo de la mano", "Finger", "إصبع اليد", "doigt", "dedo", "손가락", "手指", "手指"]
+        ["ha", "歯", "は", "noun", "tooth", "diente", "Zahn", "سِنّ", "dent", "dente", "이", "牙齿", "牙齒"],
+        ["yubi", "指", "ゆび", "noun", "finger", "dedo de la mano", "Finger", "إصبع اليد", "doigt", "dedo da mão", "손가락", "手指", "手指"]
       ]
     },
     "numbers": {
@@ -68,9 +68,9 @@
         ["haha", "母", "はは", "noun", "mother", "madre", "Mutter", "أم", "mère", "mãe", "어머니", "母亲", "母親"],
         ["chichi", "父", "ちち", "noun", "father", "padre", "Vater", "أب", "père", "pai", "아버지", "父亲", "父親"],
         ["ani", "兄", "あに", "noun", "older brother", "hermano mayor", "älterer Bruder", "أخ أكبر", "frère aîné", "irmão mais velho", "형·오빠", "哥哥", "哥哥"],
-        ["ane", "姉", "あね", "noun", "older sister", "hermana mayor", "ältere Schwester", "أخت أكبر", "sœur aînée", "irmã mais velha", "누나·언니", "姐姐", "姊姊"],
+        ["ane", "姉", "あね", "noun", "older sister", "hermana mayor", "ältere Schwester", "أخت كبرى", "sœur aînée", "irmã mais velha", "누나·언니", "姐姐", "姊姊"],
         ["otouto", "弟", "おとうと", "noun", "younger brother", "hermano menor", "jüngerer Bruder", "أخ أصغر", "frère cadet", "irmão mais novo", "남동생", "弟弟", "弟弟"],
-        ["imouto", "妹", "いもうと", "noun", "younger sister", "hermana menor", "jüngere Schwester", "أخت أصغر", "sœur cadette", "irmã mais nova", "여동생", "妹妹", "妹妹"],
+        ["imouto", "妹", "いもうと", "noun", "younger sister", "hermana menor", "jüngere Schwester", "أخت صغرى", "sœur cadette", "irmã mais nova", "여동생", "妹妹", "妹妹"],
         ["kodomo", "子供", "こども", "noun", "child", "niño", "Kind", "طفل", "enfant", "criança", "아이", "孩子", "孩子"],
         ["kazoku", "家族", "かぞく", "noun", "family", "familia", "Familie", "عائلة", "famille", "família", "가족", "家人", "家人"],
         ["ryoushin", "両親", "りょうしん", "noun", "parents", "padres", "Eltern", "الوالدان", "parents", "pais", "부모님", "父母", "父母"],
@@ -87,7 +87,7 @@
         ["sensei", "先生", "せんせい", "noun", "teacher", "profesor", "Lehrer", "معلّم", "enseignant(e)", "professor(a)", "선생님", "老师", "老師"],
         ["gakusei", "学生", "がくせい", "noun", "student", "estudiante", "Student", "طالب", "étudiant(e)", "estudante", "학생", "学生", "學生"],
         ["isha", "医者", "いしゃ", "noun", "doctor", "médico", "Arzt", "طبيب", "médecin", "médico(a)", "의사", "医生", "醫生"],
-        ["tenin", "店員", "てんいん", "noun", "shop assistant", "dependiente de tienda", "Verkäufer", "موظف متجر", "employé(e) de magasin", "atendente de loja", "점원", "店员", "店員"],
+        ["tenin", "店員", "てんいん", "noun", "shop assistant", "empleado de tienda", "Verkäufer", "موظف متجر", "employé(e) de magasin", "atendente de loja", "점원", "店员", "店員"],
         ["kaishain", "会社員", "かいしゃいん", "noun", "company employee", "empleado de una empresa", "Firmenangestellter", "موظف شركة", "employé(e) d’entreprise", "funcionário de empresa", "회사원", "公司职员", "公司職員"],
         ["namae", "名前", "なまえ", "noun", "name", "nombre", "Name", "اسم", "nom", "nome", "이름", "名字", "名字"]
       ]
@@ -111,7 +111,7 @@
       "titles": {"en": "Getting around", "es": "Desplazarse", "de": "Unterwegs", "ar": "التنقل", "fr": "Se déplacer", "pt-BR": "Transporte", "ko": "교통", "zh-Hans": "出行", "zh-Hant": "交通"},
       "words": [
         ["eki", "駅", "えき", "noun", "train station", "estación de tren", "Bahnhof", "محطة القطار", "gare", "estação de trem", "기차역", "火车站", "火車站"],
-        ["densha", "電車", "でんしゃ", "noun", "train", "tren", "Zug", "قطار", "train", "trem", "전철", "电车", "電車"],
+        ["densha", "電車", "でんしゃ", "noun", "electric train", "tren eléctrico", "elektrischer Zug", "قطار كهربائي", "train électrique", "trem elétrico", "전철", "电动列车", "電聯車"],
         ["kuruma", "車", "くるま", "noun", "car", "coche", "Auto", "سيارة", "voiture", "carro", "자동차", "汽车", "汽車"],
         ["jitensha", "自転車", "じてんしゃ", "noun", "bicycle", "bicicleta", "Fahrrad", "دراجة هوائية", "vélo", "bicicleta", "자전거", "自行车", "腳踏車"],
         ["hikouki", "飛行機", "ひこうき", "noun", "airplane", "avión", "Flugzeug", "طائرة", "avion", "avião", "비행기", "飞机", "飛機"],
@@ -265,7 +265,7 @@
         ["saifu", "財布", "さいふ", "noun", "wallet", "cartera", "Geldbörse", "محفظة نقود", "portefeuille", "carteira", "지갑", "钱包", "錢包"],
         ["kaimono", "買い物", "かいもの", "noun", "shopping", "compras", "Einkaufen", "تسوق", "achats", "compras", "쇼핑", "购物", "購物"],
         ["shouhin", "商品", "しょうひん", "noun", "merchandise", "mercancía", "Handelsware", "بضائع", "marchandise", "mercadoria", "상품", "商品", "商品"],
-        ["waribiki", "割引", "わりびき", "noun", "discount", "descuento", "Rabatt", "تخفيض", "réduction", "desconto", "할인", "折扣", "折扣"],
+        ["waribiki", "割引", "わりびき", "noun", "discount", "descuento", "Rabatt", "خصم", "réduction", "desconto", "할인", "折扣", "折扣"],
         ["zeikin", "税金", "ぜいきん", "noun", "tax", "impuesto", "Steuer", "ضريبة", "impôt", "imposto", "세금", "税金", "稅金"],
         ["ryoushuusho", "領収書", "りょうしゅうしょ", "noun", "receipt", "recibo", "Quittung", "إيصال", "reçu", "recibo", "영수증", "收据", "收據"],
         ["otsuri", "お釣り", "おつり", "noun", "change (money)", "vuelto", "Wechselgeld", "باقي النقود", "monnaie rendue", "troco", "거스름돈", "找零", "找零"],
@@ -295,7 +295,7 @@
         ["kutsushita", "靴下", "くつした", "noun", "socks", "calcetines", "Socken", "جوارب", "chaussettes", "meias", "양말", "袜子", "襪子"],
         ["tebukuro", "手袋", "てぶくろ", "noun", "gloves", "guantes", "Handschuhe", "قفازات", "gants", "luvas", "장갑", "手套", "手套"],
         ["shitagi", "下着", "したぎ", "noun", "underwear", "ropa interior", "Unterwäsche", "ملابس داخلية", "sous-vêtements", "roupa íntima", "속옷", "内衣", "內衣"],
-        ["sode", "袖", "そで", "noun", "sleeve", "manga", "Ärmel", "كم", "manche", "manga", "소매", "袖子", "袖子"],
+        ["sode", "袖", "そで", "noun", "sleeve", "manga (ropa)", "Ärmel", "كُمّ", "manche (vêtement)", "manga (roupa)", "소매", "袖子", "袖子"],
         ["eri", "襟", "えり", "noun", "collar", "cuello de una prenda", "Kragen", "ياقة", "col", "gola", "옷깃", "衣领", "衣領"],
         ["ito", "糸", "いと", "noun", "thread", "hilo", "Faden", "خيط", "fil", "linha", "실", "线", "線"],
         ["nuno", "布", "ぬの", "noun", "cloth", "tela", "Stoff", "قماش", "tissu", "tecido", "천", "布料", "布料"],
@@ -338,7 +338,7 @@
         ["shigoto", "仕事", "しごと", "noun", "work", "trabajo", "Arbeit", "عمل", "travail", "trabalho", "일", "工作", "工作"],
         ["kaigi", "会議", "かいぎ", "noun", "meeting", "reunión", "Besprechung", "اجتماع", "réunion", "reunião", "회의", "会议", "會議"],
         ["keikaku", "計画", "けいかく", "noun", "plan", "plan", "Plan", "خطة", "plan", "plano", "계획", "计划", "計畫"],
-        ["yotei", "予定", "よてい", "noun", "schedule", "programación", "Zeitplan", "جدول مواعيد", "programme", "programação", "일정", "日程", "行程"],
+        ["yotei", "予定", "よてい", "noun", "schedule", "programación", "Zeitplan", "جدول مواعيد", "programme", "programação", "일정", "日程", "日程安排"],
         ["junbi", "準備", "じゅんび", "noun", "preparation", "preparación", "Vorbereitung", "تحضير", "préparation", "preparação", "준비", "准备", "準備"],
         ["houkoku", "報告", "ほうこく", "noun", "report", "informe", "Bericht", "تقرير", "rapport", "relatório", "보고", "报告", "報告"],
         ["kyuuryou", "給料", "きゅうりょう", "noun", "salary", "salario", "Gehalt", "راتب", "salaire", "salário", "급여", "工资", "薪水"],
@@ -356,7 +356,7 @@
         ["setsumei", "説明", "せつめい", "noun", "explanation", "explicación", "Erklärung", "شرح", "explication", "explicação", "설명", "说明", "說明"],
         ["iken", "意見", "いけん", "noun", "opinion", "opinión", "Meinung", "رأي", "avis", "opinião", "의견", "意见", "意見"],
         ["yakusoku", "約束", "やくそく", "noun", "promise", "promesa", "Versprechen", "وعد", "promesse", "promessa", "약속", "承诺", "承諾"],
-        ["soudan", "相談", "そうだん", "noun", "consultation", "consulta", "Beratung", "استشارة", "consultation", "consulta", "상담", "商量", "商量"],
+        ["soudan", "相談", "そうだん", "noun", "consultation", "consulta", "Beratung", "استشارة", "consultation", "consulta", "상담", "咨询", "諮詢"],
         ["jouhou", "情報", "じょうほう", "noun", "information", "información", "Information", "معلومات", "information", "informação", "정보", "信息", "資訊"],
         ["honyaku", "翻訳", "ほんやく", "noun", "translation", "traducción", "Übersetzung", "ترجمة", "traduction", "tradução", "번역", "翻译", "翻譯"],
         ["gokai", "誤解", "ごかい", "noun", "misunderstanding", "malentendido", "Missverständnis", "سوء فهم", "malentendu", "mal-entendido", "오해", "误解", "誤解"]
@@ -386,7 +386,7 @@
         ["seiji", "政治", "せいじ", "noun", "politics", "política", "Politik", "سياسة", "politique", "política", "정치", "政治", "政治"],
         ["keizai", "経済", "けいざい", "noun", "economy", "economía", "Wirtschaft", "اقتصاد", "économie", "economia", "경제", "经济", "經濟"],
         ["houritsu", "法律", "ほうりつ", "noun", "law", "ley", "Gesetz", "قانون", "loi", "lei", "법률", "法律", "法律"],
-        ["senkyo", "選挙", "せんきょ", "noun", "election", "elección electoral", "Wahl", "انتخابات", "élection", "eleição", "선거", "选举", "選舉"],
+        ["senkyo", "選挙", "せんきょ", "noun", "election", "elecciones", "Wahl", "انتخابات", "élection", "eleição", "선거", "选举", "選舉"],
         ["kenri", "権利", "けんり", "noun", "right (entitlement)", "derecho", "Recht", "حق", "droit (légitime)", "direito (legítimo)", "권리", "权利", "權利"],
         ["gimu", "義務", "ぎむ", "noun", "obligation", "obligación", "Pflicht", "واجب", "obligation", "obrigação", "의무", "义务", "義務"],
         ["heiwa", "平和", "へいわ", "noun", "peace", "paz", "Frieden", "سلام", "paix", "paz", "평화", "和平", "和平"]
@@ -415,7 +415,7 @@
         ["kasetsu", "仮説", "かせつ", "noun", "hypothesis", "hipótesis", "Hypothese", "فرضية", "hypothèse", "hipótese", "가설", "假设", "假設"],
         ["konkyo", "根拠", "こんきょ", "noun", "basis", "fundamento", "Grundlage", "أساس", "fondement", "fundamento", "근거", "依据", "依據"],
         ["shouko", "証拠", "しょうこ", "noun", "evidence", "prueba", "Beweis", "دليل", "preuve", "evidência", "증거", "证据", "證據"],
-        ["suishin", "推進", "すいしん", "noun", "promotion (advancement)", "impulso", "Förderung", "دفع إلى الأمام", "promotion (avancement)", "impulsionamento", "추진", "推进", "推動"],
+        ["suishin", "推進", "すいしん", "noun", "advancing a project", "impulso", "Vorantreiben", "دفع إلى الأمام", "avancement d’un projet", "avanço de um projeto", "추진", "推进", "推動"],
         ["bunseki", "分析", "ぶんせき", "noun", "analysis", "análisis", "Analyse", "تحليل", "analyse", "análise", "분석", "分析", "分析"],
         ["hikaku", "比較", "ひかく", "noun", "comparison", "comparación", "Vergleich", "مقارنة", "comparaison", "comparação", "비교", "比较", "比較"],
         ["mujun", "矛盾", "むじゅん", "noun", "contradiction", "contradicción", "Widerspruch", "تناقض", "contradiction", "contradição", "모순", "矛盾", "矛盾"],
@@ -425,14 +425,14 @@
     "decisions": {
       "titles": {"en": "Decisions and negotiation", "es": "Decisiones y negociación", "de": "Entscheidungen und Verhandlungen", "ar": "القرارات والتفاوض", "fr": "Décisions et négociation", "pt-BR": "Decisões e negociação", "ko": "결정과 협상", "zh-Hans": "决策与谈判", "zh-Hant": "決策與談判"},
       "words": [
-        ["dakyou", "妥協", "だきょう", "noun", "compromise", "acuerdo mutuo", "Kompromiss", "حل وسط", "compromis", "concessão mútua", "타협", "妥协", "妥協"],
+        ["dakyou", "妥協", "だきょう", "noun", "compromise", "concesión mutua", "Kompromiss", "حل وسط", "compromis", "concessão mútua", "타협", "妥协", "妥協"],
         ["koushou", "交渉", "こうしょう", "noun", "negotiation", "negociación", "Verhandlung", "تفاوض", "négociation", "negociação", "협상", "谈判", "談判"],
         ["shoudaku", "承諾", "しょうだく", "noun", "consent", "consentimiento", "Zustimmung", "موافقة", "consentement", "consentimento", "승낙", "同意", "同意"],
         ["kyohi", "拒否", "きょひ", "noun", "refusal", "negativa", "Ablehnung", "رفض", "refus", "recusa", "거부", "拒绝", "拒絕"],
         ["sentaku-choice", "選択", "せんたく", "noun", "choice", "elección", "Auswahl", "اختيار", "choix", "escolha", "선택", "选择", "選擇"],
         ["handan", "判断", "はんだん", "noun", "judgment", "juicio", "Urteil", "حكم", "jugement", "julgamento", "판단", "判断", "判斷"],
         ["suikou", "遂行", "すいこう", "noun", "execution of a task", "ejecución de una tarea", "Durchführung", "تنفيذ مهمة", "exécution d’une tâche", "execução de tarefa", "수행", "执行任务", "執行任務"],
-        ["sokushin", "促進", "そくしん", "noun", "acceleration", "aceleración", "Beschleunigung", "تسريع", "accélération", "aceleração", "촉진", "促进", "促進"],
+        ["sokushin", "促進", "そくしん", "noun", "facilitation", "fomento", "Förderung", "تيسير", "stimulation", "incentivo", "촉진", "促进", "促進"],
         ["yokusei", "抑制", "よくせい", "noun", "restraint", "contención", "Hemmung", "كبح", "retenue", "contenção", "억제", "抑制", "抑制"],
         ["haishi", "廃止", "はいし", "noun", "abolition", "abolición", "Abschaffung", "إلغاء", "abolition", "abolição", "폐지", "废止", "廢止"]
       ]

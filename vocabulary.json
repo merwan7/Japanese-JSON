@@ -1158,7 +1158,7 @@
               "reviewStatus": "draft"
             },
             "es": {
-              "label": "pescado",
+              "label": "pez / pescado",
               "reviewStatus": "draft"
             },
             "de": {
@@ -1178,7 +1178,7 @@
               "reviewStatus": "draft"
             },
             "ko": {
-              "label": "생선",
+              "label": "물고기·생선",
               "reviewStatus": "draft"
             },
             "zh-Hans": {
@@ -2299,7 +2299,7 @@
               "reviewStatus": "draft"
             },
             "ar": {
-              "label": "سن",
+              "label": "سِنّ",
               "reviewStatus": "draft"
             },
             "fr": {
@@ -2387,7 +2387,7 @@
               "reviewStatus": "draft"
             },
             "pt-BR": {
-              "label": "dedo",
+              "label": "dedo da mão",
               "reviewStatus": "draft"
             },
             "ko": {
@@ -3523,7 +3523,7 @@
               "reviewStatus": "draft"
             },
             "ar": {
-              "label": "أخت أكبر",
+              "label": "أخت كبرى",
               "reviewStatus": "draft"
             },
             "fr": {
@@ -3683,7 +3683,7 @@
               "reviewStatus": "draft"
             },
             "ar": {
-              "label": "أخت أصغر",
+              "label": "أخت صغرى",
               "reviewStatus": "draft"
             },
             "fr": {
@@ -4651,7 +4651,7 @@
               "reviewStatus": "draft"
             },
             "es": {
-              "label": "dependiente de tienda",
+              "label": "empleado de tienda",
               "reviewStatus": "draft"
             },
             "de": {
@@ -5784,27 +5784,27 @@
           "partOfSpeech": "noun",
           "translations": {
             "en": {
-              "label": "train",
+              "label": "electric train",
               "reviewStatus": "draft"
             },
             "es": {
-              "label": "tren",
+              "label": "tren eléctrico",
               "reviewStatus": "draft"
             },
             "de": {
-              "label": "Zug",
+              "label": "elektrischer Zug",
               "reviewStatus": "draft"
             },
             "ar": {
-              "label": "قطار",
+              "label": "قطار كهربائي",
               "reviewStatus": "draft"
             },
             "fr": {
-              "label": "train",
+              "label": "train électrique",
               "reviewStatus": "draft"
             },
             "pt-BR": {
-              "label": "trem",
+              "label": "trem elétrico",
               "reviewStatus": "draft"
             },
             "ko": {
@@ -5812,11 +5812,11 @@
               "reviewStatus": "draft"
             },
             "zh-Hans": {
-              "label": "电车",
+              "label": "电动列车",
               "reviewStatus": "draft"
             },
             "zh-Hant": {
-              "label": "電車",
+              "label": "電聯車",
               "reviewStatus": "draft"
             }
           },
@@ -14309,7 +14309,7 @@
               "reviewStatus": "draft"
             },
             "ar": {
-              "label": "تخفيض",
+              "label": "خصم",
               "reviewStatus": "draft"
             },
             "fr": {
@@ -15925,7 +15925,7 @@
               "reviewStatus": "draft"
             },
             "es": {
-              "label": "manga",
+              "label": "manga (ropa)",
               "reviewStatus": "draft"
             },
             "de": {
@@ -15933,15 +15933,15 @@
               "reviewStatus": "draft"
             },
             "ar": {
-              "label": "كم",
+              "label": "كُمّ",
               "reviewStatus": "draft"
             },
             "fr": {
-              "label": "manche",
+              "label": "manche (vêtement)",
               "reviewStatus": "draft"
             },
             "pt-BR": {
-              "label": "manga",
+              "label": "manga (roupa)",
               "reviewStatus": "draft"
             },
             "ko": {
@@ -18226,7 +18226,7 @@
               "reviewStatus": "draft"
             },
             "zh-Hant": {
-              "label": "行程",
+              "label": "日程安排",
               "reviewStatus": "draft"
             }
           },
@@ -19281,11 +19281,11 @@
               "reviewStatus": "draft"
             },
             "zh-Hans": {
-              "label": "商量",
+              "label": "咨询",
               "reviewStatus": "draft"
             },
             "zh-Hant": {
-              "label": "商量",
+              "label": "諮詢",
               "reviewStatus": "draft"
             }
           },
@@ -20884,7 +20884,7 @@
               "reviewStatus": "draft"
             },
             "es": {
-              "label": "elección electoral",
+              "label": "elecciones",
               "reviewStatus": "draft"
             },
             "de": {
@@ -22419,7 +22419,7 @@
           "partOfSpeech": "noun",
           "translations": {
             "en": {
-              "label": "promotion (advancement)",
+              "label": "advancing a project",
               "reviewStatus": "draft"
             },
             "es": {
@@ -22427,7 +22427,7 @@
               "reviewStatus": "draft"
             },
             "de": {
-              "label": "Förderung",
+              "label": "Vorantreiben",
               "reviewStatus": "draft"
             },
             "ar": {
@@ -22435,11 +22435,11 @@
               "reviewStatus": "draft"
             },
             "fr": {
-              "label": "promotion (avancement)",
+              "label": "avancement d’un projet",
               "reviewStatus": "draft"
             },
             "pt-BR": {
-              "label": "impulsionamento",
+              "label": "avanço de um projeto",
               "reviewStatus": "draft"
             },
             "ko": {
@@ -22828,7 +22828,7 @@
               "reviewStatus": "draft"
             },
             "es": {
-              "label": "acuerdo mutuo",
+              "label": "concesión mutua",
               "reviewStatus": "draft"
             },
             "de": {
@@ -23391,27 +23391,27 @@
           "partOfSpeech": "noun",
           "translations": {
             "en": {
-              "label": "acceleration",
+              "label": "facilitation",
               "reviewStatus": "draft"
             },
             "es": {
-              "label": "aceleración",
+              "label": "fomento",
               "reviewStatus": "draft"
             },
             "de": {
-              "label": "Beschleunigung",
+              "label": "Förderung",
               "reviewStatus": "draft"
             },
             "ar": {
-              "label": "تسريع",
+              "label": "تيسير",
               "reviewStatus": "draft"
             },
             "fr": {
-              "label": "accélération",
+              "label": "stimulation",
               "reviewStatus": "draft"
             },
             "pt-BR": {
-              "label": "aceleração",
+              "label": "incentivo",
               "reviewStatus": "draft"
             },
             "ko": {

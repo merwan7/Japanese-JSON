@@ -199,3 +199,7 @@ See [NOTICE.md](NOTICE.md) for attribution, changes, and licensing. `build-repor
 records counts and classification gaps; it labels the corpus as draft.
 
 The five additional locales are AI-assisted short glosses drafted against the already pinned Japanese spelling, reading, selected sense and English source glosses. Chinese scripts are separately localized (including regional terms), not just character-converted. Review status remains draft pending language-specialist review; all stable IDs, source references, readings and grouping metadata remain unchanged.
+
+## December 24, 2026 source-assisted review
+
+See [translation audit](translation-audit-2026-12-24.json) for the checked dictionary snapshot, candidate reference IDs/page numbers, coverage by locale and 35 editorial refinements. All 300 pinned English senses, spellings and readings were checked against the full multilingual JMdict snapshot. Of the 2,400 non-English labels, 2,110 have a target-language reference candidate and 1,759 have normalized label overlap. Lexical overlap is not proof of sense alignment; 290 labels lack a direct target-language reference. The review consulted JMdict (German, Spanish, French), Japanese entries in Korean, Portuguese and Chinese Wiktionary via Kaikki, and Japan Foundation Marugoto Arabic coursebooks. It did not incorporate coursebook or Wiktionary definition text into the distributed corpus. The original source manifest and stable study IDs are unchanged; all glosses remain draft pending independent native-speaker review.

@@ -100,7 +100,7 @@ test("expanded vocabulary preserves deliberately selected later dictionary sense
   for (const [id, label, sourceGloss] of [
     ["netsu", "fever", "fever"],
     ["kaifuku", "recovery", "recovery (from an illness)"],
-    ["suishin", "promotion (advancement)", "promotion (of a policy, project, movement, etc.)"],
+    ["suishin", "advancing a project", "promotion (of a policy, project, movement, etc.)"],
   ]) {
     const word = bundle.vocabulary.find((v) => v.id === `vocab.${id}`);
     assert.equal(word.senses[0].translations.en.label, label);
@@ -127,4 +127,25 @@ test("all nine locale labels and theme titles are present and draft provenance i
   const bicycle = bundle.vocabulary.find(v => v.id === "vocab.jitensha").senses[0].translations;
   assert.equal(bicycle["zh-Hans"].label, "自行车");
   assert.equal(bicycle["zh-Hant"].label, "腳踏車");
+});
+
+test("source-assisted audit covers all nine languages and every correction is reflected in the generated corpus", () => {
+  const audit = readJson("../data/vocabulary/translation-audit-2026-12-24.json");
+  const locales = outputs["data/vocabulary/build-report.json"].locales;
+  assert.equal(audit.entries.length, curatedCount);
+  assert.equal(new Set(audit.entries.map(entry => entry.id)).size, curatedCount);
+  for (const entry of audit.entries) {
+    const word = bundle.vocabulary.find(word => word.id === `vocab.${entry.id}`);
+    assert(word);
+    assert.equal(word.sourceRefs[0].entryId, entry.jmdictEntryId);
+    assert.equal(word.sourceRefs[0].senseIndex, entry.selectedEnglishSenseIndex);
+    assert.equal(word.variants[0].reading, entry.reading);
+    assert.equal(word.variants[0].written, entry.written);
+    assert.deepEqual(Object.keys(entry.review), locales);
+  }
+  for (const correction of audit.corrections) {
+    const word = bundle.vocabulary.find(word => word.id === `vocab.${correction.id}`);
+    assert.equal(word.senses[0].translations[correction.locale].label, correction.new);
+    assert.equal(word.senses[0].translations[correction.locale].reviewStatus, "draft");
+  }
 });

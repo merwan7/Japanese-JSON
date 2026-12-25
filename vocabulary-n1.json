@@ -1262,7 +1262,7 @@
               "reviewStatus": "draft"
             },
             "es": {
-              "label": "elección electoral",
+              "label": "elecciones",
               "reviewStatus": "draft"
             },
             "de": {
@@ -2230,7 +2230,7 @@
           "partOfSpeech": "noun",
           "translations": {
             "en": {
-              "label": "promotion (advancement)",
+              "label": "advancing a project",
               "reviewStatus": "draft"
             },
             "es": {
@@ -2238,7 +2238,7 @@
               "reviewStatus": "draft"
             },
             "de": {
-              "label": "Förderung",
+              "label": "Vorantreiben",
               "reviewStatus": "draft"
             },
             "ar": {
@@ -2246,11 +2246,11 @@
               "reviewStatus": "draft"
             },
             "fr": {
-              "label": "promotion (avancement)",
+              "label": "avancement d’un projet",
               "reviewStatus": "draft"
             },
             "pt-BR": {
-              "label": "impulsionamento",
+              "label": "avanço de um projeto",
               "reviewStatus": "draft"
             },
             "ko": {
@@ -2639,7 +2639,7 @@
               "reviewStatus": "draft"
             },
             "es": {
-              "label": "acuerdo mutuo",
+              "label": "concesión mutua",
               "reviewStatus": "draft"
             },
             "de": {
@@ -3121,27 +3121,27 @@
           "partOfSpeech": "noun",
           "translations": {
             "en": {
-              "label": "acceleration",
+              "label": "facilitation",
               "reviewStatus": "draft"
             },
             "es": {
-              "label": "aceleración",
+              "label": "fomento",
               "reviewStatus": "draft"
             },
             "de": {
-              "label": "Beschleunigung",
+              "label": "Förderung",
               "reviewStatus": "draft"
             },
             "ar": {
-              "label": "تسريع",
+              "label": "تيسير",
               "reviewStatus": "draft"
             },
             "fr": {
-              "label": "accélération",
+              "label": "stimulation",
               "reviewStatus": "draft"
             },
             "pt-BR": {
-              "label": "aceleração",
+              "label": "incentivo",
               "reviewStatus": "draft"
             },
             "ko": {
