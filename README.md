@@ -43,7 +43,7 @@ Broader coverage of modern kanji is still a goal for a future release.
 
 The draft corpus has **300 words in 30 themed collections**, with meaning
 labels in English, Spanish, German, Arabic, French, Brazilian Portuguese, Korean,
-Simplified Chinese, and Traditional Chinese. Each study item links a chosen
+Simplified Chinese, Traditional Chinese, and Japanese. Japanese labels are short, original explanations of the selected sense rather than repeats of the headword. Each study item links a chosen
 written form and kana reading to a specific dictionary sense.
 
 ```js

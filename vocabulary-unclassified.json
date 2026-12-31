@@ -63,6 +63,10 @@
             "zh-Hant": {
               "label": "椅子",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "人がすわるための道具",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -143,6 +147,10 @@
             "zh-Hant": {
               "label": "鑰匙",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "とじた錠を開ける道具",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -222,6 +230,10 @@
             },
             "zh-Hant": {
               "label": "包包",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "持ち物を入れて運ぶ袋",
               "reviewStatus": "draft"
             }
           },
@@ -305,6 +317,10 @@
             "zh-Hant": {
               "label": "鍋",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "食べ物を煮たりゆでたりする器",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -384,6 +400,10 @@
             },
             "zh-Hant": {
               "label": "袖子",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "衣服の腕をおおう部分",
               "reviewStatus": "draft"
             }
           },
@@ -543,7 +563,8 @@
         "pt-BR": "Em casa",
         "ko": "집 안",
         "zh-Hans": "家居",
-        "zh-Hant": "居家"
+        "zh-Hant": "居家",
+        "ja": "家の中"
       },
       "studyItemIds": [
         "study.isu.chair",
@@ -561,7 +582,8 @@
         "pt-BR": "Objetos do dia a dia",
         "ko": "일상 물건",
         "zh-Hans": "日常用品",
-        "zh-Hant": "日常用品"
+        "zh-Hant": "日常用品",
+        "ja": "身の回りの道具"
       },
       "studyItemIds": [
         "study.kaban.bag"
@@ -578,7 +600,8 @@
         "pt-BR": "Na cozinha",
         "ko": "주방",
         "zh-Hans": "厨房",
-        "zh-Hant": "廚房"
+        "zh-Hant": "廚房",
+        "ja": "台所"
       },
       "studyItemIds": [
         "study.nabe.cooking-pot"
@@ -595,7 +618,8 @@
         "pt-BR": "Roupas e cuidados",
         "ko": "옷과 관리",
         "zh-Hans": "服装与护理",
-        "zh-Hant": "服裝與保養"
+        "zh-Hant": "服裝與保養",
+        "ja": "衣服と手入れ"
       },
       "studyItemIds": [
         "study.sode.sleeve"

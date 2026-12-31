@@ -63,6 +63,10 @@
             "zh-Hant": {
               "label": "鉛筆",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "黒いしんで字を書く道具",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -142,6 +146,10 @@
             },
             "zh-Hant": {
               "label": "雨傘",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "雨や日ざしをよける道具",
               "reviewStatus": "draft"
             }
           },
@@ -227,6 +235,10 @@
             "zh-Hant": {
               "label": "熱（天氣）",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "気温が高く感じられる",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -307,6 +319,10 @@
             "zh-Hant": {
               "label": "霧",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "地面の近くにただよう細かい水のつぶ",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -386,6 +402,10 @@
             },
             "zh-Hant": {
               "label": "雷聲",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "空から聞こえる放電の大きな音",
               "reviewStatus": "draft"
             }
           },
@@ -475,6 +495,10 @@
             "zh-Hant": {
               "label": "找零",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "払った額が代金をこえた分のお金",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -558,6 +582,10 @@
             "zh-Hant": {
               "label": "糖",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "甘い味をつける調味料",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -639,6 +667,10 @@
             "zh-Hant": {
               "label": "菜刀",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "食材を切るための刃物",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -718,6 +750,10 @@
             },
             "zh-Hant": {
               "label": "衣領",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "衣服の首のまわりの部分",
               "reviewStatus": "draft"
             }
           },
@@ -800,6 +836,10 @@
             "zh-Hant": {
               "label": "睡眠",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "眠って体や脳を休めること",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -880,6 +920,10 @@
             },
             "zh-Hant": {
               "label": "健康",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "心も体も元気な状態",
               "reviewStatus": "draft"
             }
           },
@@ -966,6 +1010,10 @@
             "zh-Hant": {
               "label": "截止日期",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "提出や申込みができる最後の時刻",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1049,6 +1097,10 @@
             "zh-Hant": {
               "label": "翻譯",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "別の言語に意味を移すこと",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1129,6 +1181,10 @@
             },
             "zh-Hant": {
               "label": "感激",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "ありがたいと思う気持ち",
               "reviewStatus": "draft"
             }
           },
@@ -1211,6 +1267,10 @@
             "zh-Hant": {
               "label": "後悔",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "以前の行動をくやむこと",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1291,6 +1351,10 @@
             },
             "zh-Hant": {
               "label": "選舉",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "投票で代表者などを選ぶこと",
               "reviewStatus": "draft"
             }
           },
@@ -1373,6 +1437,10 @@
             "zh-Hant": {
               "label": "義務",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "果たさなければならないこと",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1453,6 +1521,10 @@
             },
             "zh-Hant": {
               "label": "環境",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "人や生き物を取りまく条件",
               "reviewStatus": "draft"
             }
           },
@@ -1535,6 +1607,10 @@
             "zh-Hant": {
               "label": "資源",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "生活や生産に利用できるもの",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1615,6 +1691,10 @@
             },
             "zh-Hant": {
               "label": "污染",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "有害な物質などで汚れること",
               "reviewStatus": "draft"
             }
           },
@@ -1697,6 +1777,10 @@
             "zh-Hant": {
               "label": "廢棄",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "不要になったものを捨てること",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1777,6 +1861,10 @@
             },
             "zh-Hant": {
               "label": "災害",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "自然現象などによる大きな被害",
               "reviewStatus": "draft"
             }
           },
@@ -1859,6 +1947,10 @@
             "zh-Hant": {
               "label": "保護",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "大切なものを守って良い状態に保つこと",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1939,6 +2031,10 @@
             },
             "zh-Hant": {
               "label": "概念",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "物事を共通の特徴でとらえた考え",
               "reviewStatus": "draft"
             }
           },
@@ -2021,6 +2117,10 @@
             "zh-Hant": {
               "label": "假設",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "確かめるために仮に立てた説明",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2101,6 +2201,10 @@
             },
             "zh-Hant": {
               "label": "依據",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "考えや判断のもとになる理由",
               "reviewStatus": "draft"
             }
           },
@@ -2183,6 +2287,10 @@
             "zh-Hant": {
               "label": "證據",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "事実であることを示すもの",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2263,6 +2371,10 @@
             },
             "zh-Hant": {
               "label": "推動",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "物事が進むように力を加えること",
               "reviewStatus": "draft"
             }
           },
@@ -2345,6 +2457,10 @@
             "zh-Hant": {
               "label": "分析",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "細かく分けて性質や関係を調べること",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2425,6 +2541,10 @@
             },
             "zh-Hant": {
               "label": "比較",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "二つ以上のものを比べること",
               "reviewStatus": "draft"
             }
           },
@@ -2507,6 +2627,10 @@
             "zh-Hant": {
               "label": "矛盾",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "考えや事実が互いに食い違うこと",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2587,6 +2711,10 @@
             },
             "zh-Hant": {
               "label": "結論",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "考えた末に得られた答え",
               "reviewStatus": "draft"
             }
           },
@@ -2669,6 +2797,10 @@
             "zh-Hant": {
               "label": "妥協",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "互いにゆずり合って折り合うこと",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2749,6 +2881,10 @@
             },
             "zh-Hant": {
               "label": "談判",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "条件などについて相手と話し合うこと",
               "reviewStatus": "draft"
             }
           },
@@ -2831,6 +2967,10 @@
             "zh-Hant": {
               "label": "同意",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "相手の申し出を受け入れること",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2911,6 +3051,10 @@
             },
             "zh-Hant": {
               "label": "拒絕",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "求められたことを受け入れないこと",
               "reviewStatus": "draft"
             }
           },
@@ -2993,6 +3137,10 @@
             "zh-Hant": {
               "label": "選擇",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "いくつかの中から選ぶこと",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3073,6 +3221,10 @@
             },
             "zh-Hant": {
               "label": "執行任務",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "引き受けたことを実行し終えること",
               "reviewStatus": "draft"
             }
           },
@@ -3155,6 +3307,10 @@
             "zh-Hant": {
               "label": "促進",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "物事が進むよう助けること",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3235,6 +3391,10 @@
             },
             "zh-Hant": {
               "label": "抑制",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "勢いや行動をおさえること",
               "reviewStatus": "draft"
             }
           },
@@ -3317,6 +3477,10 @@
             "zh-Hant": {
               "label": "廢止",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "制度などをやめてなくすこと",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3397,6 +3561,10 @@
             },
             "zh-Hant": {
               "label": "倫理",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "人としてどう行動すべきかの原則",
               "reviewStatus": "draft"
             }
           },
@@ -3479,6 +3647,10 @@
             "zh-Hant": {
               "label": "犧牲",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "他のもののために大切なものを差し出すこと",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3559,6 +3731,10 @@
             },
             "zh-Hant": {
               "label": "威望",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "地位などによって得られる重みや信用",
               "reviewStatus": "draft"
             }
           },
@@ -3641,6 +3817,10 @@
             "zh-Hant": {
               "label": "權威",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "人に認められた力や影響力",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3721,6 +3901,10 @@
             },
             "zh-Hant": {
               "label": "寬容",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "違いなどを広い心で受け入れること",
               "reviewStatus": "draft"
             }
           },
@@ -3803,6 +3987,10 @@
             "zh-Hant": {
               "label": "偏見",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "よく知らずに決めつける考え",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3884,6 +4072,10 @@
             "zh-Hant": {
               "label": "考量",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "さまざまな事情を考えに入れること",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3964,6 +4156,10 @@
             },
             "zh-Hant": {
               "label": "誓約",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "必ず守ると固く約束すること",
               "reviewStatus": "draft"
             }
           },
@@ -5249,7 +5445,8 @@
         "pt-BR": "Objetos do dia a dia",
         "ko": "일상 물건",
         "zh-Hans": "日常用品",
-        "zh-Hant": "日常用品"
+        "zh-Hant": "日常用品",
+        "ja": "身の回りの道具"
       },
       "studyItemIds": [
         "study.enpitsu.pencil",
@@ -5267,7 +5464,8 @@
         "pt-BR": "Descrever coisas",
         "ko": "특징과 상태",
         "zh-Hans": "事物描述",
-        "zh-Hant": "事物描述"
+        "zh-Hant": "事物描述",
+        "ja": "物事のようす"
       },
       "studyItemIds": [
         "study.atsui.hot-weather"
@@ -5284,7 +5482,8 @@
         "pt-BR": "Estações e clima",
         "ko": "계절과 날씨",
         "zh-Hans": "季节与天气",
-        "zh-Hant": "季節與天氣"
+        "zh-Hant": "季節與天氣",
+        "ja": "季節と天気"
       },
       "studyItemIds": [
         "study.kiri.fog",
@@ -5302,7 +5501,8 @@
         "pt-BR": "Compras",
         "ko": "쇼핑",
         "zh-Hans": "购物",
-        "zh-Hant": "購物"
+        "zh-Hant": "購物",
+        "ja": "買い物"
       },
       "studyItemIds": [
         "study.otsuri.change"
@@ -5319,7 +5519,8 @@
         "pt-BR": "Na cozinha",
         "ko": "주방",
         "zh-Hans": "厨房",
-        "zh-Hant": "廚房"
+        "zh-Hant": "廚房",
+        "ja": "台所"
       },
       "studyItemIds": [
         "study.satou.sugar",
@@ -5337,7 +5538,8 @@
         "pt-BR": "Roupas e cuidados",
         "ko": "옷과 관리",
         "zh-Hans": "服装与护理",
-        "zh-Hant": "服裝與保養"
+        "zh-Hant": "服裝與保養",
+        "ja": "衣服と手入れ"
       },
       "studyItemIds": [
         "study.eri.collar"
@@ -5354,7 +5556,8 @@
         "pt-BR": "Saúde e cuidados",
         "ko": "건강과 치료",
         "zh-Hans": "健康与护理",
-        "zh-Hant": "健康與照護"
+        "zh-Hant": "健康與照護",
+        "ja": "健康と手当て"
       },
       "studyItemIds": [
         "study.suimin.sleep",
@@ -5372,7 +5575,8 @@
         "pt-BR": "Trabalho e projetos",
         "ko": "일과 프로젝트",
         "zh-Hans": "工作与项目",
-        "zh-Hant": "工作與專案"
+        "zh-Hant": "工作與專案",
+        "ja": "仕事と計画"
       },
       "studyItemIds": [
         "study.shimekiri.deadline"
@@ -5389,7 +5593,8 @@
         "pt-BR": "Comunicação",
         "ko": "의사소통",
         "zh-Hans": "沟通",
-        "zh-Hant": "溝通"
+        "zh-Hant": "溝通",
+        "ja": "コミュニケーション"
       },
       "studyItemIds": [
         "study.honyaku.translation"
@@ -5406,7 +5611,8 @@
         "pt-BR": "Sentimentos e desejos",
         "ko": "감정과 소망",
         "zh-Hans": "情感与愿望",
-        "zh-Hant": "情感與願望"
+        "zh-Hant": "情感與願望",
+        "ja": "気持ちと願い"
       },
       "studyItemIds": [
         "study.kansha.gratitude",
@@ -5424,7 +5630,8 @@
         "pt-BR": "Sociedade e vida pública",
         "ko": "사회와 공적 생활",
         "zh-Hans": "社会与公共生活",
-        "zh-Hant": "社會與公共生活"
+        "zh-Hant": "社會與公共生活",
+        "ja": "社会とくらし"
       },
       "studyItemIds": [
         "study.senkyo.election",
@@ -5442,7 +5649,8 @@
         "pt-BR": "Meio ambiente e recursos",
         "ko": "환경과 자원",
         "zh-Hans": "环境与资源",
-        "zh-Hant": "環境與資源"
+        "zh-Hant": "環境與資源",
+        "ja": "環境と資源"
       },
       "studyItemIds": [
         "study.kankyou.environment",
@@ -5464,7 +5672,8 @@
         "pt-BR": "Ideias e evidências",
         "ko": "사고와 근거",
         "zh-Hans": "思想与证据",
-        "zh-Hant": "思想與證據"
+        "zh-Hant": "思想與證據",
+        "ja": "考えと証拠"
       },
       "studyItemIds": [
         "study.gainen.concept",
@@ -5489,7 +5698,8 @@
         "pt-BR": "Decisões e negociação",
         "ko": "결정과 협상",
         "zh-Hans": "决策与谈判",
-        "zh-Hant": "決策與談判"
+        "zh-Hant": "決策與談判",
+        "ja": "決定と交渉"
       },
       "studyItemIds": [
         "study.dakyou.compromise",
@@ -5514,7 +5724,8 @@
         "pt-BR": "Confiança e princípios",
         "ko": "신뢰와 원칙",
         "zh-Hans": "信任与原则",
-        "zh-Hant": "信任與原則"
+        "zh-Hant": "信任與原則",
+        "ja": "信頼と原則"
       },
       "studyItemIds": [
         "study.rinri.ethics",

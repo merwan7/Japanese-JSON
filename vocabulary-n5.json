@@ -62,6 +62,10 @@
             "zh-Hant": {
               "label": "水",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "のんだり、あらったりする、とうめいな液体",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -141,6 +145,10 @@
             },
             "zh-Hant": {
               "label": "山",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "地面が高くもり上がった場所",
               "reviewStatus": "draft"
             }
           },
@@ -222,6 +230,10 @@
             "zh-Hant": {
               "label": "樹",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "太いみきがある植物",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -301,6 +313,10 @@
             },
             "zh-Hant": {
               "label": "河流",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "地上を流れる水の道",
               "reviewStatus": "draft"
             }
           },
@@ -382,6 +398,10 @@
             "zh-Hant": {
               "label": "雨",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "雲から落ちてくる水のつぶ",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -461,6 +481,10 @@
             },
             "zh-Hant": {
               "label": "一",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "数字の1",
               "reviewStatus": "draft"
             }
           },
@@ -544,6 +568,10 @@
             "zh-Hant": {
               "label": "二",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "数字の2",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -625,6 +653,10 @@
             },
             "zh-Hant": {
               "label": "三",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "数字の3",
               "reviewStatus": "draft"
             }
           },
@@ -708,6 +740,10 @@
             "zh-Hant": {
               "label": "四",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "数字の4",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -789,6 +825,10 @@
             },
             "zh-Hant": {
               "label": "五",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "数字の5",
               "reviewStatus": "draft"
             }
           },
@@ -872,6 +912,10 @@
             "zh-Hant": {
               "label": "六",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "数字の6",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -953,6 +997,10 @@
             },
             "zh-Hant": {
               "label": "七",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "数字の7",
               "reviewStatus": "draft"
             }
           },
@@ -1036,6 +1084,10 @@
             "zh-Hant": {
               "label": "八",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "数字の8",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1117,6 +1169,10 @@
             },
             "zh-Hant": {
               "label": "九",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "数字の9",
               "reviewStatus": "draft"
             }
           },
@@ -1200,6 +1256,10 @@
             "zh-Hant": {
               "label": "十",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "数字の10",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1281,6 +1341,10 @@
             },
             "zh-Hant": {
               "label": "母親",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "自分のお母さん",
               "reviewStatus": "draft"
             }
           },
@@ -1364,6 +1428,10 @@
             "zh-Hant": {
               "label": "父親",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "自分のお父さん",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1446,6 +1514,10 @@
             "zh-Hant": {
               "label": "人",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "人間",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1526,6 +1598,10 @@
             "zh-Hant": {
               "label": "男人",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "男性",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1605,6 +1681,10 @@
             },
             "zh-Hant": {
               "label": "女人",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "女性",
               "reviewStatus": "draft"
             }
           },
@@ -1689,6 +1769,10 @@
             "zh-Hant": {
               "label": "老師",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "勉強などを教えてくれる人",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1769,6 +1853,10 @@
             },
             "zh-Hant": {
               "label": "學生",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "学校などで学んでいる人",
               "reviewStatus": "draft"
             }
           },
@@ -1851,6 +1939,10 @@
             "zh-Hant": {
               "label": "名字",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "人や物を呼ぶときのことば",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -1931,6 +2023,10 @@
             },
             "zh-Hant": {
               "label": "學校",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "勉強やいろいろなことを学ぶ場所",
               "reviewStatus": "draft"
             }
           },
@@ -2013,6 +2109,10 @@
             "zh-Hant": {
               "label": "電聯車",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "電気で線路を走る乗り物",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2092,6 +2192,10 @@
             },
             "zh-Hant": {
               "label": "汽車",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "タイヤで道路を走る乗り物",
               "reviewStatus": "draft"
             }
           },
@@ -2174,6 +2278,10 @@
             "zh-Hant": {
               "label": "電",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "明かりや機械を動かすエネルギー",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2253,6 +2361,10 @@
             },
             "zh-Hant": {
               "label": "書",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "文章や絵などをまとめた読み物",
               "reviewStatus": "draft"
             }
           },
@@ -2334,6 +2446,10 @@
             },
             "zh-Hant": {
               "label": "電話",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "はなれた人と声で話す道具",
               "reviewStatus": "draft"
             }
           },
@@ -2418,6 +2534,10 @@
             "zh-Hant": {
               "label": "今天",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "いま過ごしている日",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2497,6 +2617,10 @@
             },
             "zh-Hant": {
               "label": "現在",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "この瞬間",
               "reviewStatus": "draft"
             }
           },
@@ -2579,6 +2703,10 @@
             "zh-Hant": {
               "label": "時間",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "物事が続く長さ",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2659,6 +2787,10 @@
             },
             "zh-Hant": {
               "label": "每天",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "一日もかかさず",
               "reviewStatus": "draft"
             }
           },
@@ -2741,6 +2873,10 @@
             "zh-Hant": {
               "label": "今年",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "いま過ごしている年",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2821,6 +2957,10 @@
             },
             "zh-Hant": {
               "label": "明年",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "今年の次の年",
               "reviewStatus": "draft"
             }
           },
@@ -2906,6 +3046,10 @@
             "zh-Hant": {
               "label": "吃",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "食べ物を口に入れてのみこむ",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -2989,6 +3133,10 @@
             },
             "zh-Hant": {
               "label": "看",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "目で物をとらえる",
               "reviewStatus": "draft"
             }
           },
@@ -3074,6 +3222,10 @@
             "zh-Hant": {
               "label": "聽見",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "耳で音や声をとらえる",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3157,6 +3309,10 @@
             },
             "zh-Hant": {
               "label": "閱讀",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "文字を見て意味を理解する",
               "reviewStatus": "draft"
             }
           },
@@ -3242,6 +3398,10 @@
             "zh-Hant": {
               "label": "寫",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "文字や絵を紙などにしるす",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3325,6 +3485,10 @@
             },
             "zh-Hant": {
               "label": "說話",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "言葉を声にして伝える",
               "reviewStatus": "draft"
             }
           },
@@ -3410,6 +3574,10 @@
             "zh-Hant": {
               "label": "去",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "今いる場所から別の場所へ向かう",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3493,6 +3661,10 @@
             },
             "zh-Hant": {
               "label": "來",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "別の場所からこちらへ向かう",
               "reviewStatus": "draft"
             }
           },
@@ -3578,6 +3750,10 @@
             "zh-Hant": {
               "label": "休息",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "活動をやめて体を楽にする",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3661,6 +3837,10 @@
             },
             "zh-Hant": {
               "label": "大",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "幅や高さ、量などがふつうよりある",
               "reviewStatus": "draft"
             }
           },
@@ -3746,6 +3926,10 @@
             "zh-Hant": {
               "label": "小",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "幅や高さ、量などがふつうより少ない",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3830,6 +4014,10 @@
             "zh-Hant": {
               "label": "貴",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "多くのお金が必要な",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3911,6 +4099,10 @@
             "zh-Hant": {
               "label": "天氣",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "晴れや雨などの空のようす",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -3990,6 +4182,10 @@
             },
             "zh-Hant": {
               "label": "上方",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "より高い位置",
               "reviewStatus": "draft"
             }
           },
@@ -4071,6 +4267,10 @@
             "zh-Hant": {
               "label": "下方",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "より低い位置",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -4150,6 +4350,10 @@
             },
             "zh-Hant": {
               "label": "右邊",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "北を向いたときの東側",
               "reviewStatus": "draft"
             }
           },
@@ -4231,6 +4435,10 @@
             "zh-Hant": {
               "label": "左邊",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "北を向いたときの西側",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -4310,6 +4518,10 @@
             },
             "zh-Hant": {
               "label": "前面",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "顔が向いている方",
               "reviewStatus": "draft"
             }
           },
@@ -4395,6 +4607,10 @@
             "zh-Hant": {
               "label": "後面",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "背中が向いている方",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -4474,6 +4690,10 @@
             },
             "zh-Hant": {
               "label": "裡面",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "囲まれた場所の内側",
               "reviewStatus": "draft"
             }
           },
@@ -4555,6 +4775,10 @@
             "zh-Hant": {
               "label": "外面",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "囲まれた場所の外側",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -4635,6 +4859,10 @@
             "zh-Hant": {
               "label": "東",
               "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "太陽がのぼる方角",
+              "reviewStatus": "draft"
             }
           },
           "usage": {
@@ -4714,6 +4942,10 @@
             },
             "zh-Hant": {
               "label": "西",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "太陽がしずむ方角",
               "reviewStatus": "draft"
             }
           },
@@ -4798,6 +5030,10 @@
             },
             "zh-Hant": {
               "label": "錢",
+              "reviewStatus": "draft"
+            },
+            "ja": {
+              "label": "物やサービスと交換できるもの",
               "reviewStatus": "draft"
             }
           },
@@ -6185,7 +6421,8 @@
         "pt-BR": "Natureza",
         "ko": "자연",
         "zh-Hans": "大自然",
-        "zh-Hant": "大自然"
+        "zh-Hant": "大自然",
+        "ja": "自然"
       },
       "studyItemIds": [
         "study.mizu.water",
@@ -6206,7 +6443,8 @@
         "pt-BR": "Números",
         "ko": "숫자",
         "zh-Hans": "数字",
-        "zh-Hant": "數字"
+        "zh-Hant": "數字",
+        "ja": "数"
       },
       "studyItemIds": [
         "study.ichi.one",
@@ -6232,7 +6470,8 @@
         "pt-BR": "Família",
         "ko": "가족",
         "zh-Hans": "家庭",
-        "zh-Hant": "家庭"
+        "zh-Hant": "家庭",
+        "ja": "家族"
       },
       "studyItemIds": [
         "study.haha.mother",
@@ -6250,7 +6489,8 @@
         "pt-BR": "Pessoas",
         "ko": "사람",
         "zh-Hans": "人物",
-        "zh-Hant": "人物"
+        "zh-Hant": "人物",
+        "ja": "人"
       },
       "studyItemIds": [
         "study.hito.person",
@@ -6272,7 +6512,8 @@
         "pt-BR": "Lugares",
         "ko": "장소",
         "zh-Hans": "地点",
-        "zh-Hant": "地點"
+        "zh-Hant": "地點",
+        "ja": "場所"
       },
       "studyItemIds": [
         "study.gakkou.school"
@@ -6289,7 +6530,8 @@
         "pt-BR": "Transporte",
         "ko": "교통",
         "zh-Hans": "出行",
-        "zh-Hant": "交通"
+        "zh-Hant": "交通",
+        "ja": "乗り物と移動"
       },
       "studyItemIds": [
         "study.densha.train",
@@ -6307,7 +6549,8 @@
         "pt-BR": "Em casa",
         "ko": "집 안",
         "zh-Hans": "家居",
-        "zh-Hant": "居家"
+        "zh-Hant": "居家",
+        "ja": "家の中"
       },
       "studyItemIds": [
         "study.denki.electricity"
@@ -6324,7 +6567,8 @@
         "pt-BR": "Objetos do dia a dia",
         "ko": "일상 물건",
         "zh-Hans": "日常用品",
-        "zh-Hant": "日常用品"
+        "zh-Hant": "日常用品",
+        "ja": "身の回りの道具"
       },
       "studyItemIds": [
         "study.hon.book",
@@ -6342,7 +6586,8 @@
         "pt-BR": "Tempo",
         "ko": "시간",
         "zh-Hans": "时间",
-        "zh-Hant": "時間"
+        "zh-Hant": "時間",
+        "ja": "時間"
       },
       "studyItemIds": [
         "study.kyou.today",
@@ -6362,7 +6607,8 @@
         "pt-BR": "Calendário",
         "ko": "달력",
         "zh-Hans": "日历",
-        "zh-Hant": "日曆"
+        "zh-Hant": "日曆",
+        "ja": "暦"
       },
       "studyItemIds": [
         "study.kotoshi.this-year",
@@ -6380,7 +6626,8 @@
         "pt-BR": "Ações cotidianas",
         "ko": "일상 동작",
         "zh-Hans": "日常动作",
-        "zh-Hant": "日常動作"
+        "zh-Hant": "日常動作",
+        "ja": "日常の動作"
       },
       "studyItemIds": [
         "study.taberu.to-eat",
@@ -6404,7 +6651,8 @@
         "pt-BR": "Vida cotidiana",
         "ko": "일상생활",
         "zh-Hans": "日常生活",
-        "zh-Hant": "日常生活"
+        "zh-Hant": "日常生活",
+        "ja": "毎日の生活"
       },
       "studyItemIds": [
         "study.yasumu.to-rest"
@@ -6421,7 +6669,8 @@
         "pt-BR": "Descrever coisas",
         "ko": "특징과 상태",
         "zh-Hans": "事物描述",
-        "zh-Hant": "事物描述"
+        "zh-Hant": "事物描述",
+        "ja": "物事のようす"
       },
       "studyItemIds": [
         "study.ookii.big",
@@ -6440,7 +6689,8 @@
         "pt-BR": "Estações e clima",
         "ko": "계절과 날씨",
         "zh-Hans": "季节与天气",
-        "zh-Hant": "季節與天氣"
+        "zh-Hant": "季節與天氣",
+        "ja": "季節と天気"
       },
       "studyItemIds": [
         "study.tenki.weather"
@@ -6457,7 +6707,8 @@
         "pt-BR": "Posição e direção",
         "ko": "위치와 방향",
         "zh-Hans": "位置与方向",
-        "zh-Hant": "位置與方向"
+        "zh-Hant": "位置與方向",
+        "ja": "位置と方角"
       },
       "studyItemIds": [
         "study.ue.above",
@@ -6483,7 +6734,8 @@
         "pt-BR": "Compras",
         "ko": "쇼핑",
         "zh-Hans": "购物",
-        "zh-Hant": "購物"
+        "zh-Hant": "購物",
+        "ja": "買い物"
       },
       "studyItemIds": [
         "study.okane.money"

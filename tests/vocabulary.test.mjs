@@ -82,7 +82,7 @@ test("matching conflicts include homophones, alternate readings, and localized d
   assert(has("meaningMatch", "study.ashita.tomorrow", "study.asa.morning", "es"));
   assert(has("meaningMatch", "study.ashita.tomorrow", "study.asa.morning", "de"));
   assert(has("readingMatch", "study.sentaku.laundry", "study.sentaku-choice.choice"));
-  const labels = (word) => Object.fromEntries(["en", "es", "de", "ar", "fr", "pt-BR", "ko", "zh-Hans", "zh-Hant"].map(locale => [locale, word]));
+  const labels = (word) => Object.fromEntries(["en", "es", "de", "ar", "fr", "pt-BR", "ko", "zh-Hans", "zh-Hant", "ja"].map(locale => [locale, word]));
   assert.equal(matchingConflicts([
     { id: "a", written: "水", reading: "みず", acceptedReadings: ["みず"], labels: labels("water") },
     { id: "b", written: "山", reading: "やま", acceptedReadings: ["やま"], labels: labels("mountain") },
@@ -110,8 +110,8 @@ test("expanded vocabulary preserves deliberately selected later dictionary sense
   }
 });
 
-test("all nine locale labels and theme titles are present and draft provenance is retained", () => {
-  const locales = ["en", "es", "de", "ar", "fr", "pt-BR", "ko", "zh-Hans", "zh-Hant"];
+test("all ten locale labels and theme titles are present and draft provenance is retained", () => {
+  const locales = ["en", "es", "de", "ar", "fr", "pt-BR", "ko", "zh-Hans", "zh-Hant", "ja"];
   const report = outputs["data/vocabulary/build-report.json"];
   assert.deepEqual(report.locales, locales);
   assert.equal(report.translationCount, curatedCount * locales.length);
@@ -123,13 +123,13 @@ test("all nine locale labels and theme titles are present and draft provenance i
   }
   for (const theme of bundle.collections) assert.deepEqual(Object.keys(theme.titles), locales);
   const airplane = bundle.vocabulary.find(v => v.id === "vocab.hikouki").senses[0].translations;
-  assert.deepEqual(locales.slice(4).map(locale => airplane[locale].label), ["avion", "avião", "비행기", "飞机", "飛機"]);
+  assert.deepEqual(locales.slice(4, 9).map(locale => airplane[locale].label), ["avion", "avião", "비행기", "飞机", "飛機"]);
   const bicycle = bundle.vocabulary.find(v => v.id === "vocab.jitensha").senses[0].translations;
   assert.equal(bicycle["zh-Hans"].label, "自行车");
   assert.equal(bicycle["zh-Hant"].label, "腳踏車");
 });
 
-test("source-assisted audit covers all nine languages and every correction is reflected in the generated corpus", () => {
+test("historical source-assisted audit covers original nine languages and every correction is reflected in the generated corpus", () => {
   const audit = readJson("../data/vocabulary/translation-audit-2026-12-24.json");
   const locales = outputs["data/vocabulary/build-report.json"].locales;
   assert.equal(audit.entries.length, curatedCount);
@@ -141,7 +141,7 @@ test("source-assisted audit covers all nine languages and every correction is re
     assert.equal(word.sourceRefs[0].senseIndex, entry.selectedEnglishSenseIndex);
     assert.equal(word.variants[0].reading, entry.reading);
     assert.equal(word.variants[0].written, entry.written);
-    assert.deepEqual(Object.keys(entry.review), locales);
+    assert.deepEqual(Object.keys(entry.review), locales.filter(locale => locale !== "ja"));
   }
   for (const correction of audit.corrections) {
     const word = bundle.vocabulary.find(word => word.id === `vocab.${correction.id}`);

@@ -2,7 +2,7 @@
 
 This is a **draft starter corpus**, not a complete dictionary or a verified JLPT
 vocabulary syllabus. It contains 300 entries, 300 study items, 30 themes, and 2,700
-generated meaning labels across `en`, `es`, `de`, `ar`, `fr`, `pt-BR`, `ko`, `zh-Hans`, and `zh-Hant`.
+generated meaning labels across `en`, `es`, `de`, `ar`, `fr`, `pt-BR`, `ko`, `zh-Hans`, `zh-Hant`, and `ja`.
 
 ## Files and exports
 
@@ -203,3 +203,8 @@ The five additional locales are AI-assisted short glosses drafted against the al
 ## December 24, 2026 source-assisted review
 
 See [translation audit](translation-audit-2026-12-24.json) for the checked dictionary snapshot, candidate reference IDs/page numbers, coverage by locale and 35 editorial refinements. All 300 pinned English senses, spellings and readings were checked against the full multilingual JMdict snapshot. Of the 2,400 non-English labels, 2,110 have a target-language reference candidate and 1,759 have normalized label overlap. Lexical overlap is not proof of sense alignment; 290 labels lack a direct target-language reference. The review consulted JMdict (German, Spanish, French), Japanese entries in Korean, Portuguese and Chinese Wiktionary via Kaikki, and Japan Foundation Marugoto Arabic coursebooks. It did not incorporate coursebook or Wiktionary definition text into the distributed corpus. The original source manifest and stable study IDs are unchanged; all glosses remain draft pending independent native-speaker review.
+
+
+### Japanese learning labels (2026-12-31)
+
+All 300 selected senses have original, short Japanese explanations and all 30 theme titles are localized. The Japanese labels are AI-assisted drafts based on the pinned senses, intended for native speakers and heritage learners; they do not copy a Japanese dictionary or claim independent native-speaker review. The December 24 multilingual audit remains an unchanged historical record for the original nine languages. Stable IDs, source references, classification, existing locales and pronunciation are unchanged.
